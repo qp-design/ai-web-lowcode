@@ -31,9 +31,9 @@ const useStyle = createStyles(({css, token}) => {
 //         value: 'pricesetNprice'
 //     }
 // ]
-export const GoodCategory = ({label, ...restProps}:any) => {
+export const GoodCategory = ({label, api, goodsClassName, goodsClassCode, ...restProps}:any) => {
     const {styles} = useStyle();
-    const {cateList, implCate} = useGoodCategory(label);
+    const {cateList, implCate} = useGoodCategory(label, api, goodsClassName, goodsClassCode);
     return (
         <>
             <ul className={styles.container}>
@@ -44,7 +44,7 @@ export const GoodCategory = ({label, ...restProps}:any) => {
                             cursor: 'pointer',
                             margin: '0 10px 0 20px',
                             ...restProps
-                        }} onClick={() => implCate(item)} key={index}>{item.goodsClassName}</li>
+                        }} onClick={() => implCate(item)} key={index}>{item[goodsClassName]}</li>
                     ))
                 }
             </ul>

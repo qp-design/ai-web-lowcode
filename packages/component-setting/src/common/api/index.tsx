@@ -8,8 +8,12 @@ let index = 0;
 export const ApiComponent = ({onChange, ...props}: { onChange: (e: any) => void; }) => {
     const [items, setItems] = useState([
         {
-          value: '/web/um/userDealer/saveUserDealerToAllot.json',
-          label: '注册接口'
+            value: '/web/um/userDealer/saveUserDealerToAllot.json',
+            label: '注册接口'
+        },
+        {
+            value: '/web/rs/classtree/queryClasstreePageForAt.json?classtreeType=1',
+            label: '积分商品分类'
         },
         {
             value: '/web/upm/upmupoints/queryUpmupointsListPageByUser.json',
@@ -284,8 +288,8 @@ export const ApiComponent = ({onChange, ...props}: { onChange: (e: any) => void;
             label: 'b2b商品详情搜索'
         },
         {
-            value: 'web/rs/rsGoodsClass/queryGoodsClassTreeForBusStr.json',
-            label: '分类搜索'
+            value: '/web/rs/rsGoodsClass/queryGoodsClassTreeForBusStr.json',
+            label: '普通商品分类'
         },
         {
             value: 'web/pte/ptfpmode/queryPtfpmodesToStr.json',

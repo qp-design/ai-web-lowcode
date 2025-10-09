@@ -216,7 +216,10 @@ const service : Array<TypeComponent> = [
         label: '全部商品',
         color: '#444',
         fontSize: 14,
-        fontWeight: 400
+        fontWeight: 400,
+        goodsClassName: 'goodsClassName',
+        goodsClassCode: 'goodsClassCode',
+        api: '/web/rs/rsGoodsClass/queryGoodsClassTreeForBusStr.json',
       },
       related: {
         settings: GoodCategoryComponentSettings,
