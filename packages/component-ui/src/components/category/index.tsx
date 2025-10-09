@@ -297,15 +297,13 @@ export const Category = ({width, height, backgroundColor, widthHover, _tourist}:
     _tourist: boolean;
 }) => {
     const [apiData, setApiData] = useState([]);
-    console.log(1111, apiData);
     const {styles} = useStyles({height, width, backgroundColor, widthHover, hoverHeight: Math.max((apiData.length) * 41 + 20, height)  });
     useEffect(() => {
         (async () => {
             try {
                 const params = _tourist ? { _tourist: true } : {};
                 const data = await post('/web/rs/rsGoodsClass/queryGoodsClassTreeForBusStr.json', params);
-                console.log(306, data);
-                setApiData(data);
+                setApiData(data || []);
             } catch (err) {
                 console.error(err);
             }

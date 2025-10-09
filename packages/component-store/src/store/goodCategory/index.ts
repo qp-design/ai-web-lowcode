@@ -9,7 +9,7 @@ export const useGoodCategory = (label: string, api:string, goodsClassName: strin
     console.log(9, goodsClassName, goodsClassCode);
     useEffect(() => {
         classTreeCodeImpl();
-    }, [api, goodsClassName, goodsClassCode]);
+    }, [api, label, goodsClassName, goodsClassCode]);
 
     const implCate = (item:any) => {
         if (item.childList && item.childList.length > 0) {

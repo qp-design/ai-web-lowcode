@@ -9,26 +9,14 @@ const containerField: FieldType[] = [
     type: 'color',
   },
   {
+    label: '面包屑标题',
+    name: 'label',
+    type: 'text',
+  },
+  {
     label: '高度',
     name: 'height',
     type: 'number',
-  },
-  {
-    label: '参数',
-    name: 'config',
-    type: 'formList',
-    extraProps: {
-      innerForm: [
-        {
-          label: '参数',
-          name: 'label',
-        },
-        {
-          label: '值',
-          name: 'value',
-        }
-      ]
-    }
   },
   {
     label: '文本大小',
