@@ -4,8 +4,7 @@ import { ButtonComponent } from "../../basic";
 import {useMemo} from "react";
 import {get} from "lodash";
 import {useFormImpl} from "@brushes/form";
-import {Form, Modal, QRCode} from "antd";
-
+import {Form, Modal, QRCode, Image} from "antd";
 
 const PayBuy = ({  saveText, storeKey, transformSubmitDataConfig = [] }: {storeKey: string; saveText: string; transformSubmitDataConfig?: Array<{
         type: string;
@@ -37,7 +36,7 @@ const PayBuy = ({  saveText, storeKey, transformSubmitDataConfig = [] }: {storeK
                 closeIcon={null}
                 footer={null}
             >
-                <QRCode value={url} />
+                { url === 'https://brushes.oss-cn-shanghai.aliyuncs.com/static/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20251021143154_3749_373.png' ? <Image src={url} /> : <QRCode value={url} /> }
             </Modal>
             <ButtonComponent
                 width={180}

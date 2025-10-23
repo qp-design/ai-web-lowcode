@@ -18,9 +18,10 @@ export function useOrderResult(storeKey = 'payInfo') {
 
   const paymentImpl = (code: string, paywd?: string) => {
     switch (code) {
-      // case 'wechatwap':
-      //   wechatwap();
-      //   break;
+      case 'unionpaypc':
+        title.current = '银行支付';
+        wechatBank(code);
+        break;
       case 'wechatpc':
         title.current = '微信支付';
         wechatpc(code);
@@ -131,6 +132,20 @@ export function useOrderResult(storeKey = 'payInfo') {
       }
     }, 500)
   }
+
+  // h5 银行
+  const wechatBank = async (code:string) => {
+    try {
+      // const res = await nonBasicAccoutPrepay(code);
+      // const url = get(res, 'dataObj.requestData.code_url', '');
+      setUrl('https://brushes.oss-cn-shanghai.aliyuncs.com/static/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20251021143154_3749_373.png');
+      setOpen(true);
+      // syncFetchOrderStatus();
+      setLoading(false);
+    } catch (err) {
+      setLoading(false);
+    }
+  };
 
   // h5 微信
   const wechatpc = async (code:string) => {
