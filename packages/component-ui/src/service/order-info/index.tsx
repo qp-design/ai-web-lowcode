@@ -4,7 +4,7 @@ import {Text} from '../../basic'
 import {useOrderGood, useOrderInfo, useSearchParamHook} from "component-store";
 import {fixPrice} from "@brushes/component-tool";
 import {useEffect, useState} from "react";
-import {NumberComponent, URComponent} from "../../service";
+import {NumberComponent, URComponent, RebMoneyComponent} from "../../service";
 
 const OrderInfo = ({storeKey, padding, margin, ...props}:{storeKey: string; padding: object; margin: object}) => {
     useOrderGood(storeKey);
@@ -38,11 +38,12 @@ const OrderInfo = ({storeKey, padding, margin, ...props}:{storeKey: string; padd
             setPayMoney(result);
             setModuleStore({
                 _freight: freightValue,
-                _payMoney: result
+                _payMoney: result,
+                _rebMoney: rebMoney,
             })
         }
 
-    }, [shoppingCountPrice, creditMoney, couponMoney, freightValue, ur, points]);
+    }, [shoppingCountPrice, creditMoney, couponMoney, freightValue, ur, points, rebMoney]);
 
     return (
         <div style={{...padding, ...margin, ...props}}>
@@ -84,15 +85,39 @@ const OrderInfo = ({storeKey, padding, margin, ...props}:{storeKey: string; padd
                     <Text color={'#666'} fontSize={14} text={'授信付款：'}></Text>
                     <Text text={fixPrice(creditMoney, '-')} textAlign={'right'} width={120} color={'#f00'}></Text>
                 </Container> : null }
-                { goodsType !== '06' && <Container
-                        alignItems={'center'}
-                        margin={{marginBottom: 10}}
-                        justifyContent={'flex-end'}
-                        flexDirection={'row'}
-                    >
-                        <Text color={'#666'} fontSize={14} text={'返利金额：'}></Text>
-                        <Text text={fixPrice(rebMoney, '-')} textAlign={'right'} width={120} color={'#f00'}></Text>
-                    </Container> }
+                { goodsType !== '06' &&
+
+                    <Element
+                        is={Container}
+                        id={'REB'}
+                        canvas>
+                        <Container
+                            canvas
+                            alignItems={'center'}
+                            margin={{marginBottom: 10}}
+                            justifyContent={'flex-end'}
+                            flexDirection={'row'}
+                        >
+                            <Text canvas color={'#666'} fontSize={14} text={'返利金额：'}></Text>
+                            <Element width={120} is={Container} canvas id={'ur-money'}>
+                                <RebMoneyComponent/>
+                            </Element>
+                        </Container>
+                    </Element>
+
+                    // <Container
+                    //     alignItems={'center'}
+                    //     margin={{marginBottom: 10}}
+                    //     justifyContent={'flex-end'}
+                    //     flexDirection={'row'}
+                    // >
+                    //     <Text color={'#666'} fontSize={14} text={'返利金额：'}></Text>
+                    //     <Text text={fixPrice(rebMoney, '-')} textAlign={'right'} width={120} color={'#f00'}></Text>
+                    // </Container>
+
+
+
+                }
                 <Element
                     is={Container}
                     id={'UR'}
