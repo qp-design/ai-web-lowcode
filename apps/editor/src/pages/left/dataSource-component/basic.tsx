@@ -1,8 +1,8 @@
 import {combine} from '@brushes/component-core';
-import Materials from 'component-ui/components';
-import * as BasicComponent from 'component-ui/basic';
-import * as ServiceComponent from 'component-ui/service';
-import * as Operate from 'component-ui/operate';
+import Materials from '@brushes/lowcode-component-ui/components';
+import * as BasicComponent from '@brushes/lowcode-component-ui/basic';
+import * as ServiceComponent from '@brushes/lowcode-component-ui/service';
+import * as Operate from '@brushes/lowcode-component-ui/operate';
 import {
   ButtonSettings,
   TextCompnentSettings,
@@ -52,6 +52,7 @@ const basic : Array<TypeComponent> = [
     setting: {
       props: {
         isNeedRegister: true,
+        protocol: false
       },
       related: {
         settings: LoginComponentSettings,

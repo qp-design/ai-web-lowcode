@@ -1,7 +1,8 @@
 import {useEditor} from '@craftjs/core';
-import {Button, Row, Col, Typography, Tag} from 'antd';
+import {Button, Row, Col, Typography, Tag, message} from 'antd';
 import React from 'react';
-import {getNode, setNode} from "@/module";
+import {getNode, resetNode, setNode} from "@/module";
+import {isEmpty} from "lodash";
 
 export const SettingsPanel = () => {
   const {actions: { add, delete : deleteAction }, selected, isEnabled, query: { createNode, node }} = useEditor((state, query) => {
@@ -32,16 +33,22 @@ export const SettingsPanel = () => {
 
   const pasterImpl = () => {
       const node = getNode();
-      add(node, selected.id)
+      if(!isEmpty(node)) {
+          add(node, selected.id)
+          resetNode()
+      } else {
+          message.info('先复制组件')
+      }
   }
-
+    console.log(43, selected);
   return isEnabled && selected ? (
     <Row>
       <Col span={12}>
         <Typography.Title level={5}>选中的组件</Typography.Title>
       </Col>
       <Col style={{textAlign: "right"}} span={12}>
-        <Tag color="#1677ff">{selected.name}</Tag>
+          <Tag color="#1677ff">{selected.node.displayName}</Tag>
+          <Tag color="#1677ff">{selected.name}</Tag>
       </Col>
       <Col span={24}>
         <div style={{marginTop: 10}}>

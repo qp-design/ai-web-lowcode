@@ -125,7 +125,8 @@ const useStyles = createStyles(({css}) => {
     }
 })
 
-const LoginWrap: FC<{ children: ReactNode; data: string; isNeedRegister: boolean }> = ({isNeedRegister, children, data}) => {
+
+const LoginWrap: FC<{ children: ReactNode; data: string; protocol?: boolean; isNeedRegister: boolean }> = ({isNeedRegister, children, data, protocol = false}) => {
     const [index, setIndex] = useState<number>(0);
     const {styles} = useStyles();
     const formConfig = useMemo(() => {
@@ -144,6 +145,7 @@ const LoginWrap: FC<{ children: ReactNode; data: string; isNeedRegister: boolean
                         index={index}
                         children={children}
                         isNeedRemeber={[0, 1].includes(index)}
+                        protocol={protocol}
                         formConfig={formConfig}
                     />
                 </div>
