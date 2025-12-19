@@ -52,6 +52,8 @@ const mine : Array<TypeComponent> = [
       props: {
         dataPath: '',
         ROWKEYY: 'id',
+        providerNum: '',
+        consumeNum: '',
         columns: [],
         type: '',
         storeKey: '_skuInfo',
