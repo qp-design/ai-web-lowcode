@@ -816,9 +816,9 @@
   integrity sha512-KGwLXlKgCsQtUOLkStxbD8Qt+ZP0eAVmSBmtvZA+5FvAT4XTocPpdtte41DDJOnQtdsfwYBQ0G1cnA3KhBx/Xg==
 
 "@brushes/request@^2.0.2":
-  version "2.0.3"
-  resolved "https://registry.npmjs.org/@brushes/request/-/request-2.0.3.tgz#d4e9c0055a6428ab511da169c5b6397175bfff46"
-  integrity sha512-vnrrcBiOUoyn9/hE5v13PBL36oTNnYeMmP7VD9Vs2CfAHP3OEUOhRq44nQ56ZatPH8SnPH2jaObNNyBJG9cdwg==
+  version "2.0.4"
+  resolved "https://registry.npmjs.org/@brushes/request/-/request-2.0.4.tgz#89b32feea03a69f0332f1e0941e94358d4623b98"
+  integrity sha512-ANw6AULR2E/7ZPOJpLb47O78o/onHCvqLH8AYFIzAmgWSeboVJ/MJeWnoRCLu9tytTRPBTUBuHA3cvyA52k1Eg==
   dependencies:
     "@brushes/utils" "^1.0.0"
     flyio "^0.6.14"
