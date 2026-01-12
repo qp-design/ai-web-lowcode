@@ -21,13 +21,17 @@ export function useOrderResult(storeKey = "payInfo") {
 
   const paymentImpl = (code: string, paywd: string) => {
     switch (code) {
-      case 'unionpaypc':
-        title.current = '银行支付';
-        wechatBank(code);
-        break;
+      // case 'unionpaypc':
+      //   title.current = '银行支付';
+      //   wechatBank(code);
+      //   break;
       case 'wechatpc':
         title.current = '微信支付';
         wechatpc(code);
+        break;
+      case 'ngpaygateway':
+        title.current = "银行卡支付";
+        ngpaygateway(code);
         break;
       case "alipaywap":
         title.current = "支付宝支付";
@@ -109,6 +113,18 @@ export function useOrderResult(storeKey = "payInfo") {
           onCancel() {},
         });
       }
+      setLoading(false);
+    }
+  };
+
+  // 网关支付
+  const ngpaygateway = async (code: string) => {
+    try {
+      const res = await nonBasicAccoutPrepay(code);
+      const { Cshdk_Url } = JSON.parse(get(res, 'dataObj.htmlStr'));
+      window.open(Cshdk_Url, '_blank');
+      setLoading(false);
+    } catch (err) {
       setLoading(false);
     }
   };
