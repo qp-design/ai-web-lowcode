@@ -12,7 +12,7 @@ interface DataType {
     goodsCamount: number;
     contractGoodsArefnum: number;
     contractGoodsGtype: string;
-    skuNo: string
+    skuNo: string;
 }
 
 export const TableComponent: React.FC<{
@@ -30,8 +30,13 @@ export const TableComponent: React.FC<{
 
         useEffect(() => {
             if (!isEmpty(storeDataSource)) {
-                onChange(storeDataSource);
-                setDataSource(storeDataSource)
+                const list = storeDataSource.map((item:any) => ({
+                    ...item,
+                    goodsMax: item.goodsNum,
+                    goodsNum: item.goodsMinnum || 1
+                }))
+                onChange(list);
+                setDataSource(list)
             }
             if(!isMounted.current && isEmpty(storeDataSource)) {
                 onChange([]);
@@ -61,7 +66,7 @@ export const TableComponent: React.FC<{
                 width: 120,
                 align: 'center',
                 dataIndex: 'goodsNum',
-                render(_, record: DataType, ind: number) {
+                render(_, record: DataType & { goodsMax: number; goodsMinnum: number }, ind: number) {
                     return (
                         <>
                             {
@@ -82,11 +87,16 @@ export const TableComponent: React.FC<{
                                                 })
                                                 onChange(n);
                                             },
-                                            min: 1,
+                                            max: record.goodsMax,
+                                            min: record.goodsMinnum || 1,
                                         }
                                     },
                                 ], form)
                             }
+                            <div style={{fontSize: 12, marginTop: 10}}>
+                                <p>最小起订量{record.goodsMinnum || 1}</p>
+                                <p>库存:{record.goodsMax}</p>
+                            </div>
                         </>
                     )
                 },

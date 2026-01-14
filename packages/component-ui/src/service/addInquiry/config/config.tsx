@@ -14,7 +14,7 @@ export const formConfig: (e: string, openKey: string) => FieldType[] = (storeKey
     {
         name: 'contactPhone',
         label: '联系方式',
-        rules: [{ required: true, pattern: /^1[3-9]\d{9}$/, message: '请输入正确手机号码'}],
+        rules: [{ pattern: /^1[3-9]\d{9}$/, message: '请输入正确手机号码'}],
         type: 'text',
     },
     {
