@@ -25,13 +25,16 @@ const ResultJsx = () => {
 }
 const Root = () => {
     const params = new URLSearchParams(document.location.search);
-    let appmanageCode = params.get("appmanageCode") || '';
+    const appmanageCode = params.get("appmanageCode") || '';
     const [menu, setMenu] = useState([]);
     const [menuNoCommon, setMenuNoCommon] = useState([]);
     const [menuChild, setMenuChild] = useState([]);
     const setModuleRootStore = useModuleRootContext(s=>s.setModuleRootStore);
     useEffect(() => {
         (async ()=> {
+            if(params.get("saasToken")) {
+                localStorage.setItem("saas-token", params.get("saasToken") || '');
+            }
             const {list} = await get('/web/cms/tginfoMenu/queryNewTginfoMenuTree.json', {
                 dataState: 2,
                 appmanageCode
