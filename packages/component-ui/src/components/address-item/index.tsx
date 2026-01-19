@@ -60,7 +60,7 @@ const ItemSelect = ({onChange, form, description, callbackName, storeKey, openKe
             form.setFieldsValue({addressId});
 
             // 在确认订单页面需要查询运费
-            if(searchParams.get('shoppingGoodsIdStr') || searchParams.get('skuId')) {
+            if(searchParams.get('shoppingGoodsIdStr') || searchParams.get('skuId') || searchParams.get('skuIdStr')) {
                 fetchFreight(addressId);
             }
         }
@@ -102,6 +102,9 @@ const ItemSelect = ({onChange, form, description, callbackName, storeKey, openKe
             let appendParam = {}
             if(searchParams.get('shoppingGoodsIdStr')) {
                 appendParam.shoppingGoodsIdStr = searchParams.get('shoppingGoodsIdStr')
+            }
+            if(searchParams.get('skuIdStr')) {
+                appendParam.skuIdStr = searchParams.get('skuIdStr')
             }
             if(searchParams.get('skuId')) {
                 appendParam.skuIdStr = JSON.stringify([

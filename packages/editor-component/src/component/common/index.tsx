@@ -6,13 +6,13 @@ const I = ({menuOpcode}:{menuOpcode: string}) => {
     useQueryInitData(menuOpcode)
     return (
         <Frame>
-            <Element
-                className={'root-container'}
-                canvas
-                is={ContainerWrap}
-                data-cy="root-container"
-            >
-            </Element>
+            {/*<Element*/}
+            {/*    className={'root-container'}*/}
+            {/*    canvas*/}
+            {/*    is={ContainerWrap}*/}
+            {/*    data-cy="root-container"*/}
+            {/*>*/}
+            {/*</Element>*/}
         </Frame>
     )
 }
