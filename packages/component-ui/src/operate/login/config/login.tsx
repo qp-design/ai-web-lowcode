@@ -4,16 +4,15 @@ export const loginWithAccount: Array<FieldType> = [
     ...userPhone,
     {
         name: 'passwd',
-        type: 'text',
+        type: 'password',
         label: '',
         rules: [{ required: true, message: '请输入密码' }],
         extraProps: {
             // prefix: <QjIcon style={{ fontSize: '24px' }} name={'icon-mima'} />,
-            placeholder: '请输入登陆密码',
+            placeholder: '请输入登录密码',
             style: {
                 height: 40
             },
-            type: 'password'
         }
     },
     ...imgCode,
