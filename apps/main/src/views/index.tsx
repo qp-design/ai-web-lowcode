@@ -25,11 +25,13 @@ const ResultJsx = () => {
 }
 const Root = () => {
     const params = new URLSearchParams(document.location.search);
+    console.log(29, params);
     const appmanageCode = params.get("appmanageCode") || '';
     const [menu, setMenu] = useState([]);
     const [menuNoCommon, setMenuNoCommon] = useState([]);
     const [menuChild, setMenuChild] = useState([]);
     const setModuleRootStore = useModuleRootContext(s=>s.setModuleRootStore);
+    const _userInfo = useModuleRootContext(s=> s.rootStore._userInfo);
     useEffect(() => {
         (async ()=> {
             if(params.get("saasToken")) {
@@ -65,7 +67,7 @@ const Root = () => {
             setMenuChild(children);
             setMenu(menu)
         })()
-    }, []);
+    }, [_userInfo]);
     return (
         <AliveScope>
             <Routes>
