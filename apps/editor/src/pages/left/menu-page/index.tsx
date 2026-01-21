@@ -30,7 +30,8 @@ const ItemJsx = ({label, id}: {label:string; id: string}) => {
     setSearchParams({
       target: e.target.dataset.id,
       token: params.get('token') as string,
-      phone: params.get('phone') as string
+      phone: params.get('phone') as string,
+      ...params.get('proappCode') ? {proappCode: params.get('proappCode') as string } : {},
     })
   }
 
