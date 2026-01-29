@@ -1,0 +1,1081 @@
+{
+  "ROOT": {
+    "type": {
+      "resolvedName": "ContainerWrap"
+    },
+    "isCanvas": true,
+    "props": {
+      "width": "100",
+      "height": 0,
+      "background": "#ffffff05",
+      "className": "root-container",
+      "data-cy": "root-container"
+    },
+    "displayName": "ContainerWrap",
+    "custom": {},
+    "hidden": false,
+    "nodes": [
+      "I3aLjuhYll"
+    ],
+    "linkedNodes": {}
+  },
+  "4kaj9tlei0": {
+    "type": {
+      "resolvedName": "Container"
+    },
+    "isCanvas": true,
+    "props": {
+      "width": "100%",
+      "margin": {},
+      "padding": {
+        "paddingLeft": 5,
+        "paddingRight": 5,
+        "paddingTop": 5,
+        "paddingBottom": 5
+      },
+      "positionValue": {},
+      "height": "auto",
+      "backgroundImage": "",
+      "background": "rgba(255,255,255,0)",
+      "flexDirection": "row",
+      "justifyContent": "space-between",
+      "alignItems": "center"
+    },
+    "displayName": "Container",
+    "custom": {},
+    "parent": "ZbhXBSA8sy",
+    "hidden": false,
+    "nodes": [
+      "Aet_hIdXI9",
+      "FBpgnLexWp"
+    ],
+    "linkedNodes": {}
+  },
+  "Aet_hIdXI9": {
+    "type": {
+      "resolvedName": "Text"
+    },
+    "isCanvas": false,
+    "props": {
+      "module": "moduleStore",
+      "storeKey": "_skuInfo",
+      "fontWeight": 700,
+      "fontSize": 16,
+      "num": 1,
+      "color": "#444",
+      "text": "确认收货地址",
+      "textAlign": "left",
+      "padding": {},
+      "margin": {}
+    },
+    "displayName": "Text",
+    "custom": {},
+    "parent": "4kaj9tlei0",
+    "hidden": false,
+    "nodes": [],
+    "linkedNodes": {}
+  },
+  "FBpgnLexWp": {
+    "type": {
+      "resolvedName": "ButtonComponent"
+    },
+    "isCanvas": false,
+    "props": {
+      "text": "新增收获地址",
+      "type": "link",
+      "danger": true
+    },
+    "displayName": "ButtonComponent",
+    "custom": {},
+    "parent": "4kaj9tlei0",
+    "hidden": false,
+    "nodes": [],
+    "linkedNodes": {}
+  },
+  "Gal_lBiRGP": {
+    "type": {
+      "resolvedName": "Container"
+    },
+    "isCanvas": true,
+    "props": {
+      "width": "100%",
+      "margin": {},
+      "padding": {
+        "paddingLeft": 5,
+        "paddingRight": 5,
+        "paddingTop": 5,
+        "paddingBottom": 5
+      },
+      "positionValue": {},
+      "height": "auto",
+      "backgroundImage": "",
+      "background": "rgba(255,255,255,0)",
+      "flexDirection": "row",
+      "justifyContent": "space-between",
+      "alignItems": "flex-start"
+    },
+    "displayName": "Container",
+    "custom": {},
+    "parent": "ZbhXBSA8sy",
+    "hidden": false,
+    "nodes": [
+      "nawY8mZvVH",
+      "myqNlLQsax"
+    ],
+    "linkedNodes": {}
+  },
+  "nawY8mZvVH": {
+    "type": {
+      "resolvedName": "Text"
+    },
+    "isCanvas": false,
+    "props": {
+      "module": "moduleStore",
+      "storeKey": "_skuInfo",
+      "fontWeight": 500,
+      "fontSize": 14,
+      "num": 1,
+      "color": "#444",
+      "text": "配送至：",
+      "textAlign": "left",
+      "padding": {},
+      "margin": {}
+    },
+    "displayName": "Text",
+    "custom": {},
+    "parent": "Gal_lBiRGP",
+    "hidden": false,
+    "nodes": [],
+    "linkedNodes": {}
+  },
+  "myqNlLQsax": {
+    "type": {
+      "resolvedName": "ApiComponent"
+    },
+    "isCanvas": false,
+    "props": {
+      "componentType": "detail",
+      "gap": 10,
+      "num": 5,
+      "isSearch": false,
+      "pageSize": 10,
+      "defaultValue": "[]",
+      "dataPath": "",
+      "margin": {
+        "marginTop": 5,
+        "marginBottom": 5,
+        "marginLeft": 5,
+        "marginRight": 5
+      },
+      "comDefaultValue": "[]",
+      "width": 1100,
+      "callbackName": "addressQueryRetry",
+      "api": "web/um/address/queryAddressBymerberCode.json"
+    },
+    "displayName": "ApiComponent",
+    "custom": {},
+    "parent": "Gal_lBiRGP",
+    "hidden": false,
+    "nodes": [],
+    "linkedNodes": {
+      "detail-basic": "djdmaNPo7_"
+    }
+  },
+  "djdmaNPo7_": {
+    "type": {
+      "resolvedName": "Container"
+    },
+    "isCanvas": true,
+    "props": {
+      "width": "100%",
+      "margin": {},
+      "padding": {},
+      "positionValue": {},
+      "height": "auto",
+      "backgroundImage": "",
+      "background": "rgba(255,255,255,0)",
+      "flexDirection": "column"
+    },
+    "displayName": "Container",
+    "custom": {},
+    "parent": "myqNlLQsax",
+    "hidden": false,
+    "nodes": [],
+    "linkedNodes": {}
+  },
+  "FZWImdGE_g": {
+    "type": "div",
+    "isCanvas": true,
+    "props": {},
+    "displayName": "div",
+    "custom": {},
+    "parent": "s53bmif7ve",
+    "hidden": false,
+    "nodes": [
+      "77blszyXZm"
+    ],
+    "linkedNodes": {}
+  },
+  "77blszyXZm": {
+    "type": {
+      "resolvedName": "ButtonComponent"
+    },
+    "isCanvas": false,
+    "props": {
+      "text": "退出",
+      "type": "link",
+      "fontSize": 12,
+      "loading": false
+    },
+    "displayName": "ButtonComponent",
+    "custom": {},
+    "parent": "FZWImdGE_g",
+    "hidden": false,
+    "nodes": [],
+    "linkedNodes": {}
+  },
+  "v3rTaGMPU3": {
+    "type": {
+      "resolvedName": "OutContainer"
+    },
+    "isCanvas": true,
+    "props": {
+      "params": [],
+      "width": 1200,
+      "height": "auto",
+      "backgroundImage": "",
+      "background": "rgba(255,255,255,0)",
+      "flexDirection": "row",
+      "alignItems": "center",
+      "justifyContent": "space-between"
+    },
+    "displayName": "OutContainer",
+    "custom": {},
+    "parent": "8Dd8iE0tv0",
+    "hidden": false,
+    "nodes": [
+      "Y_z0lBS58d",
+      "XxxkQ-CWmy"
+    ],
+    "linkedNodes": {}
+  },
+  "Y_z0lBS58d": {
+    "type": {
+      "resolvedName": "Container"
+    },
+    "isCanvas": true,
+    "props": {
+      "width": "100%",
+      "margin": {},
+      "padding": {},
+      "positionValue": {},
+      "height": "auto",
+      "backgroundImage": "",
+      "background": "rgba(255,255,255,0)",
+      "flexDirection": "row",
+      "alignItems": "center",
+      "id": "menu-top-left"
+    },
+    "displayName": "Container",
+    "custom": {},
+    "parent": "v3rTaGMPU3",
+    "hidden": false,
+    "nodes": [
+      "2X86zLYSxY",
+      "vdNSPEaxqr",
+      "sYXwz-cBOr",
+      "CPyErL4838",
+      "GsUXCWnH3B"
+    ],
+    "linkedNodes": {}
+  },
+  "2X86zLYSxY": {
+    "type": {
+      "resolvedName": "Text"
+    },
+    "isCanvas": false,
+    "props": {
+      "module": "moduleStore",
+      "storeKey": "_skuInfo",
+      "fontWeight": 400,
+      "fontSize": 12,
+      "num": 2,
+      "color": "#444",
+      "text": "您好，",
+      "textAlign": "left",
+      "padding": {},
+      "margin": {}
+    },
+    "displayName": "Text",
+    "custom": {},
+    "parent": "Y_z0lBS58d",
+    "hidden": false,
+    "nodes": [],
+    "linkedNodes": {}
+  },
+  "vdNSPEaxqr": {
+    "type": {
+      "resolvedName": "Text"
+    },
+    "isCanvas": false,
+    "props": {
+      "module": "rootStore",
+      "storeKey": "_userInfo",
+      "fontWeight": 400,
+      "fontSize": 12,
+      "num": 2,
+      "color": "#444",
+      "text": "用户名",
+      "textAlign": "left",
+      "padding": {},
+      "margin": {},
+      "code": "userName"
+    },
+    "displayName": "Text",
+    "custom": {},
+    "parent": "Y_z0lBS58d",
+    "hidden": false,
+    "nodes": [],
+    "linkedNodes": {}
+  },
+  "sYXwz-cBOr": {
+    "type": {
+      "resolvedName": "Text"
+    },
+    "isCanvas": false,
+    "props": {
+      "module": "moduleStore",
+      "storeKey": "_skuInfo",
+      "fontWeight": 400,
+      "fontSize": 12,
+      "num": 2,
+      "color": "#444",
+      "text": "欢迎来到千匠",
+      "textAlign": "left",
+      "padding": {},
+      "margin": {}
+    },
+    "displayName": "Text",
+    "custom": {},
+    "parent": "Y_z0lBS58d",
+    "hidden": false,
+    "nodes": [],
+    "linkedNodes": {}
+  },
+  "CPyErL4838": {
+    "type": {
+      "resolvedName": "DividerComponent"
+    },
+    "isCanvas": false,
+    "props": {
+      "dashed": false,
+      "plain": false,
+      "borderWidth": 1,
+      "orientationMargin": 0,
+      "orientation": "center",
+      "type": "vertical",
+      "margin": {
+        "marginBottom": 0,
+        "marginLeft": 0,
+        "marginRight": 0,
+        "marginTop": 0
+      },
+      "borderColor": "#ccc"
+    },
+    "displayName": "DividerComponent",
+    "custom": {},
+    "parent": "Y_z0lBS58d",
+    "hidden": false,
+    "nodes": [],
+    "linkedNodes": {}
+  },
+  "GsUXCWnH3B": {
+    "type": {
+      "resolvedName": "ButtonComponent"
+    },
+    "isCanvas": false,
+    "props": {
+      "text": "退出",
+      "type": "link",
+      "paddingLeft": 0,
+      "paddingRight": 0,
+      "fontSize": 12
+    },
+    "displayName": "ButtonComponent",
+    "custom": {},
+    "parent": "Y_z0lBS58d",
+    "hidden": false,
+    "nodes": [],
+    "linkedNodes": {}
+  },
+  "XxxkQ-CWmy": {
+    "type": {
+      "resolvedName": "Container"
+    },
+    "isCanvas": true,
+    "props": {
+      "width": "100%",
+      "margin": {},
+      "padding": {},
+      "positionValue": {},
+      "height": "auto",
+      "backgroundImage": "",
+      "background": "rgba(255,255,255,0)",
+      "flexDirection": "row",
+      "alignItems": "center",
+      "justifyContent": "flex-end",
+      "id": "menu-top"
+    },
+    "displayName": "Container",
+    "custom": {},
+    "parent": "v3rTaGMPU3",
+    "hidden": false,
+    "nodes": [
+      "iKIbEBwZ2q"
+    ],
+    "linkedNodes": {}
+  },
+  "iKIbEBwZ2q": {
+    "type": {
+      "resolvedName": "NavigatorComponent"
+    },
+    "isCanvas": false,
+    "props": {
+      "menu": [
+        {
+          "title": "购物车",
+          "path": "/car",
+          "imgUrl": "https://prodtyds.obs.cn-north-4.myhuaweicloud.com:443/img%2F20250331f7e7c9f325aa4b5cb8ee5c5ca828cdf8.png"
+        },
+        {
+          "title": "个人中心",
+          "path": "/user"
+        },
+        {
+          "title": "400-990-3366",
+          "imgUrl": "https://prodtyds.obs.cn-north-4.myhuaweicloud.com:443/img%2F202503314f43092f8bbd4c68858fa21ef1b2fe81.png"
+        }
+      ],
+      "isNeedLine": true,
+      "className": "nav",
+      "padding": {
+        "paddingTop": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 10,
+        "paddingRight": 10
+      }
+    },
+    "displayName": "NavigatorComponent",
+    "custom": {},
+    "parent": "XxxkQ-CWmy",
+    "hidden": false,
+    "nodes": [],
+    "linkedNodes": {}
+  },
+  "I3aLjuhYll": {
+    "type": {
+      "resolvedName": "OutContainer"
+    },
+    "isCanvas": true,
+    "props": {
+      "params": [],
+      "width": "1400",
+      "height": "auto",
+      "backgroundImage": "",
+      "background": "rgba(255,255,255,0)",
+      "flexDirection": "column"
+    },
+    "displayName": "OutContainer",
+    "custom": {},
+    "parent": "ROOT",
+    "hidden": false,
+    "nodes": [
+      "UfSX24VzT0"
+    ],
+    "linkedNodes": {}
+  },
+  "UfSX24VzT0": {
+    "type": {
+      "resolvedName": "ApiComponent"
+    },
+    "isCanvas": false,
+    "props": {
+      "componentType": "list",
+      "gap": 15,
+      "num": 2,
+      "isSearch": false,
+      "pageSize": 5,
+      "defaultValue": "[]",
+      "dataPath": "",
+      "margin": {
+        "marginTop": 5,
+        "marginBottom": 5,
+        "marginLeft": 0,
+        "marginRight": 0
+      },
+      "api": "web/pm/promotion/queryPromotionListByGoodsCode.json",
+      "params": [
+        {
+          "key": "promotionInType",
+          "value": "0"
+        },
+        {
+          "key": "checkSku",
+          "value": "1"
+        },
+        {
+          "key": "checkBargain",
+          "value": "1"
+        }
+      ]
+    },
+    "displayName": "ApiComponent",
+    "custom": {},
+    "parent": "I3aLjuhYll",
+    "hidden": false,
+    "nodes": [],
+    "linkedNodes": {
+      "card-basic": "goFb4ah6SQ"
+    }
+  },
+  "goFb4ah6SQ": {
+    "type": {
+      "resolvedName": "Container"
+    },
+    "isCanvas": true,
+    "props": {
+      "width": "100%",
+      "margin": {},
+      "padding": {},
+      "positionValue": {},
+      "height": "auto",
+      "backgroundImage": "",
+      "background": "rgba(255,255,255,0)",
+      "flexDirection": "column"
+    },
+    "displayName": "Container",
+    "custom": {},
+    "parent": "UfSX24VzT0",
+    "hidden": false,
+    "nodes": [
+      "AGkLzSfi02"
+    ],
+    "linkedNodes": {}
+  },
+  "AGkLzSfi02": {
+    "type": {
+      "resolvedName": "CardLRComponent"
+    },
+    "isCanvas": false,
+    "props": {
+      "borderRadius": 6,
+      "borderColor": "#ededed",
+      "padding": {
+        "paddingLeft": 8,
+        "paddingRight": 8,
+        "paddingTop": 8,
+        "paddingBottom": 8
+      },
+      "$_actions": "\\n/* 导入对应的store*/\\nimport { useModuleContext } from \\"
+      @brushes/component-core
+      \
+      \
+      ";\\nimport { useNavigateImpl } from \\"
+      @brushes/component-tool
+      \
+      \
+      ";\\n\\nfunction useDiyHook() {\\n   const skuInfo = useModuleContext(s=> s.moduleStore._skuInfo)\\n    /* 自定义hook里面导入 */\\n    const { navigator } = useNavigateImpl();\\n    /* @param 路由地址  \'/path?a=b&c=d\' */\\n    return () => {\\n       navigator(`/activityDetail?promotionCode=${skuInfo.promotionCode}`);\\n    }\\n}\\nexport default useDiyHook;\\n                ",
+      "$$_actions": "\\"
+      use
+      strict
+      \
+      \
+      ";Object.defineProperty(exports, \\"
+      __esModule
+      \
+      \
+      ", {value: true});\\n/* 导入对应的store*/\\nvar _componentcore = require(\'@brushes/component-core\');\\nvar _componenttool = require(\'@brushes/component-tool\');\\n\\nfunction useDiyHook() {\\n   const skuInfo = _componentcore.useModuleContext.call(void 0, s=> s.moduleStore._skuInfo)\\n    /* 自定义hook里面导入 */\\n    const { navigator } = _componenttool.useNavigateImpl.call(void 0, );\\n    /* @param 路由地址  \'/path?a=b&c=d\' */\\n    return () => {\\n       navigator(`/activityDetail?promotionCode=${skuInfo.promotionCode}`);\\n    }\\n}\\nexports. default = useDiyHook;\\n                "
+    },
+    "displayName": "CardLRComponent",
+    "custom": {},
+    "parent": "goFb4ah6SQ",
+    "hidden": false,
+    "nodes": [],
+    "linkedNodes": {
+      "card-lr": "mm8hcoFyCT"
+    }
+  },
+  "mm8hcoFyCT": {
+    "type": {
+      "resolvedName": "Container"
+    },
+    "isCanvas": true,
+    "props": {
+      "width": "100%",
+      "margin": {},
+      "padding": {},
+      "positionValue": {},
+      "height": 156,
+      "backgroundImage": "",
+      "background": "rgba(255,255,255,0)",
+      "flexDirection": "row"
+    },
+    "displayName": "Container",
+    "custom": {},
+    "parent": "AGkLzSfi02",
+    "hidden": false,
+    "nodes": [
+      "iVVDEI2-5D",
+      "HtKfJxQkO8"
+    ],
+    "linkedNodes": {}
+  },
+  "iVVDEI2-5D": {
+    "type": {
+      "resolvedName": "Container"
+    },
+    "isCanvas": true,
+    "props": {
+      "width": "215",
+      "margin": {},
+      "padding": {},
+      "positionValue": {},
+      "height": 166,
+      "backgroundImage": "",
+      "background": "rgba(255,255,255,0)",
+      "flexDirection": "column",
+      "id": "card-image"
+    },
+    "displayName": "Container",
+    "custom": {},
+    "parent": "mm8hcoFyCT",
+    "hidden": false,
+    "nodes": [
+      "fc7EoFtJ2M"
+    ],
+    "linkedNodes": {}
+  },
+  "fc7EoFtJ2M": {
+    "type": {
+      "resolvedName": "ImageComponent"
+    },
+    "isCanvas": false,
+    "props": {
+      "width": 215,
+      "height": 156,
+      "image": {
+        "path": "",
+        "imgUrl": ""
+      },
+      "code": "promotionUrl",
+      "borderRadius": 8
+    },
+    "displayName": "ImageComponent",
+    "custom": {},
+    "parent": "iVVDEI2-5D",
+    "hidden": false,
+    "nodes": [],
+    "linkedNodes": {}
+  },
+  "HtKfJxQkO8": {
+    "type": {
+      "resolvedName": "Container"
+    },
+    "isCanvas": true,
+    "props": {
+      "width": "100%",
+      "margin": {},
+      "padding": {
+        "paddingTop": 0,
+        "paddingBottom": 4,
+        "paddingLeft": 15,
+        "paddingRight": 10
+      },
+      "positionValue": {},
+      "height": "auto",
+      "backgroundImage": "",
+      "background": "rgba(255,255,255,0)",
+      "flexDirection": "column"
+    },
+    "displayName": "Container",
+    "custom": {},
+    "parent": "mm8hcoFyCT",
+    "hidden": false,
+    "nodes": [
+      "Gqj7p6C6uI",
+      "2xQdbH5r-X",
+      "f-JfE99b4E",
+      "HKBT5jRVd1",
+      "V8Ze57DuJh",
+      "WbWYzaKfTx"
+    ],
+    "linkedNodes": {}
+  },
+  "Gqj7p6C6uI": {
+    "type": {
+      "resolvedName": "Text"
+    },
+    "isCanvas": false,
+    "props": {
+      "module": "moduleStore",
+      "storeKey": "_skuInfo",
+      "fontWeight": 700,
+      "fontSize": 15,
+      "num": 1,
+      "color": "#444",
+      "text": "默认文本",
+      "textAlign": "left",
+      "padding": {},
+      "margin": {
+        "marginTop": 5,
+        "marginBottom": 8
+      },
+      "code": "promotionName",
+      "width": 205
+    },
+    "displayName": "Text",
+    "custom": {},
+    "parent": "HtKfJxQkO8",
+    "hidden": false,
+    "nodes": [],
+    "linkedNodes": {}
+  },
+  "2xQdbH5r-X": {
+    "type": {
+      "resolvedName": "Container"
+    },
+    "isCanvas": false,
+    "props": {
+      "width": "100%",
+      "margin": {},
+      "padding": {},
+      "positionValue": {},
+      "height": "auto",
+      "backgroundImage": "",
+      "background": "rgba(255,255,255,0)",
+      "flexDirection": "row"
+    },
+    "displayName": "Container",
+    "custom": {},
+    "parent": "HtKfJxQkO8",
+    "hidden": false,
+    "nodes": [
+      "6BmFDmO9lC",
+      "QSYC6XyS_a"
+    ],
+    "linkedNodes": {}
+  },
+  "6BmFDmO9lC": {
+    "type": {
+      "resolvedName": "Text"
+    },
+    "isCanvas": false,
+    "props": {
+      "module": "moduleStore",
+      "storeKey": "_skuInfo",
+      "fontWeight": 400,
+      "fontSize": 12,
+      "num": 2,
+      "color": "#444",
+      "text": "活动编码：",
+      "textAlign": "left",
+      "padding": {},
+      "margin": {}
+    },
+    "displayName": "Text",
+    "custom": {},
+    "parent": "2xQdbH5r-X",
+    "hidden": false,
+    "nodes": [],
+    "linkedNodes": {}
+  },
+  "QSYC6XyS_a": {
+    "type": {
+      "resolvedName": "Text"
+    },
+    "isCanvas": false,
+    "props": {
+      "module": "moduleStore",
+      "storeKey": "_skuInfo",
+      "fontWeight": 400,
+      "fontSize": 12,
+      "num": 2,
+      "color": "#444",
+      "text": "默认文本",
+      "textAlign": "left",
+      "padding": {},
+      "margin": {},
+      "code": "promotionCode"
+    },
+    "displayName": "Text",
+    "custom": {},
+    "parent": "2xQdbH5r-X",
+    "hidden": false,
+    "nodes": [],
+    "linkedNodes": {}
+  },
+  "f-JfE99b4E": {
+    "type": {
+      "resolvedName": "Container"
+    },
+    "isCanvas": false,
+    "props": {
+      "width": "100%",
+      "margin": {
+        "marginTop": 2
+      },
+      "padding": {
+        "paddingBottom": 0
+      },
+      "positionValue": {},
+      "height": "auto",
+      "backgroundImage": "",
+      "background": "rgba(255,255,255,0)",
+      "flexDirection": "row"
+    },
+    "displayName": "Container",
+    "custom": {},
+    "parent": "HtKfJxQkO8",
+    "hidden": false,
+    "nodes": [
+      "n3wi2JmPK5",
+      "DtNyGsksOe"
+    ],
+    "linkedNodes": {}
+  },
+  "n3wi2JmPK5": {
+    "type": {
+      "resolvedName": "Text"
+    },
+    "isCanvas": false,
+    "props": {
+      "module": "moduleStore",
+      "storeKey": "_skuInfo",
+      "fontWeight": 400,
+      "fontSize": 12,
+      "num": 2,
+      "color": "#444",
+      "text": "活动类型：",
+      "textAlign": "left",
+      "padding": {},
+      "margin": {},
+      "width": 60
+    },
+    "displayName": "Text",
+    "custom": {},
+    "parent": "f-JfE99b4E",
+    "hidden": false,
+    "nodes": [],
+    "linkedNodes": {}
+  },
+  "DtNyGsksOe": {
+    "type": {
+      "resolvedName": "Text"
+    },
+    "isCanvas": false,
+    "props": {
+      "module": "moduleStore",
+      "storeKey": "_skuInfo",
+      "fontWeight": 400,
+      "fontSize": 12,
+      "num": 1,
+      "color": "#444",
+      "text": "默认文本",
+      "textAlign": "left",
+      "padding": {},
+      "margin": {},
+      "width": 120,
+      "code": "pbName"
+    },
+    "displayName": "Text",
+    "custom": {},
+    "parent": "f-JfE99b4E",
+    "hidden": false,
+    "nodes": [],
+    "linkedNodes": {}
+  },
+  "HKBT5jRVd1": {
+    "type": {
+      "resolvedName": "Container"
+    },
+    "isCanvas": true,
+    "props": {
+      "width": "100%",
+      "margin": {
+        "marginTop": 0
+      },
+      "padding": {},
+      "positionValue": {},
+      "height": "auto",
+      "backgroundImage": "",
+      "background": "rgba(255,255,255,0)",
+      "flexDirection": "row",
+      "justifyContent": "flex-start",
+      "alignItems": "center"
+    },
+    "displayName": "Container",
+    "custom": {},
+    "parent": "HtKfJxQkO8",
+    "hidden": false,
+    "nodes": [
+      "xEgLExH4q2",
+      "3sxlqhIhb7"
+    ],
+    "linkedNodes": {}
+  },
+  "xEgLExH4q2": {
+    "type": {
+      "resolvedName": "Text"
+    },
+    "isCanvas": false,
+    "props": {
+      "module": "moduleStore",
+      "storeKey": "_skuInfo",
+      "fontWeight": 400,
+      "fontSize": 12,
+      "num": 2,
+      "color": "#444",
+      "text": "开始时间：",
+      "textAlign": "left",
+      "padding": {},
+      "margin": {
+        "marginTop": 2,
+        "marginBottom": 2
+      }
+    },
+    "displayName": "Text",
+    "custom": {},
+    "parent": "HKBT5jRVd1",
+    "hidden": false,
+    "nodes": [],
+    "linkedNodes": {}
+  },
+  "3sxlqhIhb7": {
+    "type": {
+      "resolvedName": "Text"
+    },
+    "isCanvas": false,
+    "props": {
+      "module": "moduleStore",
+      "storeKey": "_skuInfo",
+      "fontWeight": 400,
+      "fontSize": 12,
+      "num": 2,
+      "color": "#444",
+      "text": "默认文本",
+      "textAlign": "left",
+      "padding": {},
+      "margin": {},
+      "code": "promotionBegintime",
+      "transformData": "time",
+      "format": "YYYY-MM-DD hh:mm:ss"
+    },
+    "displayName": "Text",
+    "custom": {},
+    "parent": "HKBT5jRVd1",
+    "hidden": false,
+    "nodes": [],
+    "linkedNodes": {}
+  },
+  "V8Ze57DuJh": {
+    "type": {
+      "resolvedName": "Container"
+    },
+    "isCanvas": true,
+    "props": {
+      "width": "100%",
+      "margin": {},
+      "padding": {},
+      "positionValue": {},
+      "height": "auto",
+      "backgroundImage": "",
+      "background": "rgba(255,255,255,0)",
+      "flexDirection": "row",
+      "alignItems": "center"
+    },
+    "displayName": "Container",
+    "custom": {},
+    "parent": "HtKfJxQkO8",
+    "hidden": false,
+    "nodes": [
+      "Via3R1n1RB",
+      "-yXMQczZUT"
+    ],
+    "linkedNodes": {}
+  },
+  "Via3R1n1RB": {
+    "type": {
+      "resolvedName": "Text"
+    },
+    "isCanvas": false,
+    "props": {
+      "module": "moduleStore",
+      "storeKey": "_skuInfo",
+      "fontWeight": 400,
+      "fontSize": 12,
+      "num": 2,
+      "color": "#444",
+      "text": "结束时间：",
+      "textAlign": "left",
+      "padding": {},
+      "margin": {
+        "marginTop": 0,
+        "marginBottom": 2
+      }
+    },
+    "displayName": "Text",
+    "custom": {},
+    "parent": "V8Ze57DuJh",
+    "hidden": false,
+    "nodes": [],
+    "linkedNodes": {}
+  },
+  "-yXMQczZUT": {
+    "type": {
+      "resolvedName": "Text"
+    },
+    "isCanvas": false,
+    "props": {
+      "module": "moduleStore",
+      "storeKey": "_skuInfo",
+      "fontWeight": 400,
+      "fontSize": 12,
+      "num": 2,
+      "color": "#444",
+      "text": "默认文本",
+      "textAlign": "left",
+      "padding": {},
+      "margin": {},
+      "code": "promotionEndtime",
+      "transformData": "time",
+      "format": "YYYY-MM-DD hh:mm:ss"
+    },
+    "displayName": "Text",
+    "custom": {},
+    "parent": "V8Ze57DuJh",
+    "hidden": false,
+    "nodes": [],
+    "linkedNodes": {}
+  },
+  "WbWYzaKfTx": {
+    "type": {
+      "resolvedName": "ButtonComponent"
+    },
+    "isCanvas": false,
+    "props": {
+      "text": "立即参与",
+      "type": "primary",
+      "margin": {
+        "marginTop": 5
+      },
+      "$_actions": "\\n/* 导入对应的store*/\\nimport { useModuleContext } from \\"@brushes/component-core\\";\\nimport { useNavigateImpl } from \\"@brushes/component-tool\\";\\n\\nfunction useDiyHook() {\\n   const skuInfo = useModuleContext(s=> s.moduleStore._skuInfo)\\n    /* 自定义hook里面导入 */\\n    const { navigator } = useNavigateImpl();\\n    /* @param 路由地址  \'/path?a=b&c=d\' */\\n    return () => {\\n       navigator(`/activityDetail?promotionCode=${skuInfo.promotionCode}`);\\n    }\\n}\\nexport default useDiyHook;\\n                ",
+      "$$_actions": "\\"use strict\\";Object.defineProperty(exports, \\"__esModule\\", {value: true});\\n/* 导入对应的store*/\\nvar _componentcore = require(\'@brushes/component-core\');\\nvar _componenttool = require(\'@brushes/component-tool\');\\n\\nfunction useDiyHook() {\\n   const skuInfo = _componentcore.useModuleContext.call(void 0, s=> s.moduleStore._skuInfo)\\n    /* 自定义hook里面导入 */\\n    const { navigator } = _componenttool.useNavigateImpl.call(void 0, );\\n    /* @param 路由地址  \'/path?a=b&c=d\' */\\n    return () => {\\n       navigator(`/activityDetail?promotionCode=${skuInfo.promotionCode}`);\\n    }\\n}\\nexports. default = useDiyHook;\\n                "
+    },
+    "displayName": "ButtonComponent",
+    "custom": {},
+    "parent": "HtKfJxQkO8",
+    "hidden": false,
+    "nodes": [],
+    "linkedNodes": {}
+  }
+}
