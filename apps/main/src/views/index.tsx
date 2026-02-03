@@ -78,22 +78,22 @@ const Root = () => {
                 <Route path="/merchantStore" element={<Common menuOpcode={'merchantStore'}/>}/>
                 { menu.length ? <Route path="/" element={<Common menuOpcode={'common'}/>}>
                     {/* 默认首页 */}
-                        <Route
-                            index
-                            element={<KeepAlive name={'index'} id={'index'}><Common menuOpcode={'index'}/></KeepAlive>}
-                        />
-                        <Route
-                            path="/index"
-                            element={<KeepAlive name={'index'} id={'index'}><Common menuOpcode={'index'}/></KeepAlive>}
-                        />
+                    <Route
+                        index
+                        element={<KeepAlive name={'index'} id={'index'}><Common menuOpcode={'index'}/></KeepAlive>}
+                    />
+                    <Route
+                        path="/index"
+                        element={<KeepAlive name={'index'} id={'index'}><Common menuOpcode={'index'}/></KeepAlive>}
+                    />
                     {/* 其他路由 */}
                     {
                         menu.map(item => (
                             <Fragment key={item.menuOpcode}>
                                 { item.menuOpcode !== 'userCenter' ? <Route
-                                    path={item.menuOpcode}
-                                    element={<Common menuOpcode={item.menuOpcode}/>}
-                                /> :
+                                        path={item.menuOpcode}
+                                        element={<Common menuOpcode={item.menuOpcode}/>}
+                                    /> :
                                     <Route
                                         path={item.menuOpcode}
                                         element={<Common menuOpcode={item.menuOpcode}/>}
@@ -118,7 +118,7 @@ const Root = () => {
                         ))
                     }
                     <Route path="*" element={<ResultJsx/>}/>
-               </Route> : null }
+                </Route> : null }
             </Routes>
         </AliveScope>
     );

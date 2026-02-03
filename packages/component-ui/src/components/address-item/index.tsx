@@ -137,7 +137,9 @@ const ItemSelect = ({onChange, form, description, callbackName, storeKey, openKe
 
     const changeImpl = async (e: RadioChangeEvent, onChange: (e: any) => void) => {
         onChange(e.target.value);
-        await fetchFreight(e.target.value)
+        if(searchParams.get('shoppingGoodsIdStr') || searchParams.get('skuId') || searchParams.get('skuIdStr')) {
+            await fetchFreight(e.target.value)
+        }
     }
 
     const children = useMemo(() => {
