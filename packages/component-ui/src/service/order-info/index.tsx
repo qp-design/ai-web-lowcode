@@ -161,6 +161,7 @@ const OrderInfo = ({storeKey, padding, margin, contractType = '06', ...props}:{c
                 </Element>
                 <Element
                     is={Container}
+                    canvas
                     id={'account-info-tips'}
                     margin={{marginBottom: 10}}
                     justifyContent={'flex-end'}
