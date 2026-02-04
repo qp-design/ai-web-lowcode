@@ -12,6 +12,7 @@ import { post } from "@brushes/request";
 export function useOrderPay(selfPickupKey: string) {
   const navigator = useNavigate();
   const [shoppingGoodsIdStr] = useSearchParamHook(["shoppingGoodsIdStr"]);
+  const [noPay] = useSearchParamHook(["noPay"]);
   const { getGoodsList } = useGetCarNum();
   const form = Form.useFormInstance();
   const [loading, setLoading] = useState(false);
@@ -131,7 +132,8 @@ export function useOrderPay(selfPickupKey: string) {
       if (
         value.contractPmode + "" === "1" ||
         value.creditType == "100" ||
-        _payMoney === 0
+        _payMoney === 0 ||
+        noPay
       ) {
         navigator(`/result?contractBillcode=${contractBillcode}`, {
           replace: true,
