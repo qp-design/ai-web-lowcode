@@ -12,16 +12,15 @@ const Protocol: FC<{ children: ReactNode; isNeedRegister: boolean; actionImpl: (
             {['update'].includes(mode) ? (
                 <div></div>
             ) : (
-                <Form.Item name="protocol" valuePropName="checked" rules={[{ required: true, message: '请勾选协议' }]}>
-                    <Element width={270} id={'protocol12'} is={Container} canvas
-                             alignItems={'center'}
-                             justifyContent={'flex-start'}
-                             flexDirection={'row'}>
+                <Form.Item name="protocol1" valuePropName="checked" rules={[{ required: true, message: '请勾选协议' }]}>
+                    <div style={{display: 'flex', justifyContent: 'space-between', alignItems: 'center'}}>
                             <Checkbox>
-                                <Text text={'阅读并同意'}></Text>
+                                <Element id={'infoText'} canvas is={Container}>
+                                    <Text text={'阅读并同意'}></Text>
+                                </Element>
                             </Checkbox>
                             <Element width={180} id={'info'} canvas is={Container}></Element>
-                    </Element>
+                    </div>
 
                 </Form.Item>
             )}
