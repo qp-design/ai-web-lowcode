@@ -21,7 +21,7 @@ const containerField: FieldType[] = [
     type: 'number',
   },
   {
-    label: '订单类型',
+    label: '订单类型(不计算优惠)',
     name: 'contractType',
     type: 'text',
     extraProps: {

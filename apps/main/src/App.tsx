@@ -18,7 +18,6 @@ const domNode = document.getElementById("app")!;
 
 const ThemeComponent = () => {
     const setModuleRootStore = useModuleRootContext(s =>s.setModuleRootStore);
-
     const {colorPrimary, colorBgTextHover} = useModuleRootContext(s => s.rootStore._themeColor) || {};
 
     useEffect(() => {
