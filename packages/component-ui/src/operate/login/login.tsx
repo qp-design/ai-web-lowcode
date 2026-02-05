@@ -41,7 +41,7 @@ export const Login: FC<LoginType> = ({ name, type, _callbackimpl, children, isNe
                         key={isNeedRemeber + mode}
                         name={'normal_login' + mode + name}
                         className="login-form"
-                        initialValues={isNeedRemeber ? { remember: true, protocol } : { protocol }}
+                        initialValues={isNeedRemeber ? { remember: true } : { }}
                         onFinish={onFinish}
                     >
                         {dynamicFormFields(formConfig, form)}
