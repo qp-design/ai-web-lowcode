@@ -60,26 +60,24 @@ const OrderInfo = ({storeKey, padding, margin, contractType = '06', ...props}:{c
                     <Text color={'#666'} fontSize={14} text={'商品总件数：'}></Text>
                     <Text text={fixPrice(goodsCamount)} textAlign={'right'} width={120} color={'#f00'} code={'totalNum'}></Text>
                 </Container>
-                { !isOnlyFreight ? <>
-                        <Container
-                            alignItems={'center'}
-                            margin={{marginBottom: 10}}
-                            justifyContent={'flex-end'}
-                            flexDirection={'row'}
-                        >
-                            <Text color={'#666'} fontSize={14} text={'商品总金额：'}></Text>
-                            <Text text={fixPrice(totalMoney)} textAlign={'right'} width={120} color={'#f00'} code={'totalNum'}></Text>
-                        </Container>
-                    <Container
-                        alignItems={'center'}
-                        margin={{marginBottom: 10}}
-                        justifyContent={'flex-end'}
-                        flexDirection={'row'}
-                    >
-                        <Text color={'#666'} fontSize={14} text={'优惠金额：'}></Text>
-                        <Text text={fixPrice(comDisMoney + couponMoney, '-')} textAlign={'right'} width={120} color={'#f00'}></Text>
-                    </Container>
-                </> : null }
+                <Container
+                    alignItems={'center'}
+                    margin={{marginBottom: 10}}
+                    justifyContent={'flex-end'}
+                    flexDirection={'row'}
+                >
+                    <Text color={'#666'} fontSize={14} text={'商品总金额：'}></Text>
+                    <Text text={fixPrice(totalMoney)} textAlign={'right'} width={120} color={'#f00'} code={'totalNum'}></Text>
+                </Container>
+                { !isOnlyFreight && <Container
+                    alignItems={'center'}
+                    margin={{marginBottom: 10}}
+                    justifyContent={'flex-end'}
+                    flexDirection={'row'}
+                >
+                    <Text color={'#666'} fontSize={14} text={'优惠金额：'}></Text>
+                    <Text text={fixPrice(comDisMoney + couponMoney, '-')} textAlign={'right'} width={120} color={'#f00'}></Text>
+                </Container> }
                 { creditType ? <Container
                     alignItems={'center'}
                     margin={{marginBottom: 10}}
@@ -89,25 +87,23 @@ const OrderInfo = ({storeKey, padding, margin, contractType = '06', ...props}:{c
                     <Text color={'#666'} fontSize={14} text={'授信付款：'}></Text>
                     <Text text={fixPrice(creditMoney, '-')} textAlign={'right'} width={120} color={'#f00'}></Text>
                 </Container> : null }
-                { !isOnlyFreight &&
-                    <Element
-                        is={Container}
-                        id={'REB'}
-                        canvas>
-                        <Container
-                            canvas
-                            alignItems={'center'}
-                            margin={{marginBottom: 10}}
-                            justifyContent={'flex-end'}
-                            flexDirection={'row'}
-                        >
-                            <Text canvas color={'#666'} fontSize={14} text={'返利金额：'}></Text>
-                            <Element width={120} is={Container} canvas id={'ur-money'}>
-                                <NumberComponent color={'#f00'} fontSize={14} textAlign={'right'} prefix={'-'} storeKey={'_rebMoney'}/>
-                            </Element>
-                        </Container>
-                    </Element>
-                }
+                <Element
+                    is={Container}
+                    id={'REB'}
+                    canvas>
+                    <Container
+                        canvas
+                        alignItems={'center'}
+                        margin={{marginBottom: 10}}
+                        justifyContent={'flex-end'}
+                        flexDirection={'row'}
+                    >
+                        <Text canvas color={'#666'} fontSize={14} text={'返利金额：'}></Text>
+                        <Element width={120} is={Container} canvas id={'ur-money'}>
+                            <NumberComponent color={'#f00'} fontSize={14} textAlign={'right'} prefix={'-'} storeKey={'_rebMoney'}/>
+                        </Element>
+                    </Container>
+                </Element>
                 <Element
                     is={Container}
                     id={'UR'}
@@ -160,9 +156,9 @@ const OrderInfo = ({storeKey, padding, margin, contractType = '06', ...props}:{c
                     </Element>
                 </Element>
                 <Element
-                    is={Container}
                     canvas
-                    id={'account-info-tips'}
+                    is={Container}
+                    id={'account-info-tips1'}
                     margin={{marginBottom: 10}}
                     justifyContent={'flex-end'}
                     flexDirection={'row'}
