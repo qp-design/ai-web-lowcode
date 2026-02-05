@@ -135,9 +135,7 @@ export function useOrderPay(selfPickupKey: string) {
         _payMoney === 0 ||
         noPay
       ) {
-        navigator(`/result?contractBillcode=${contractBillcode}`, {
-          replace: true,
-        });
+        navigator(`/result?contractBillcode=${contractBillcode}`);
       } else {
         const { dataObj } = await post(
           "web/oc/contract/syncContractBatchState.json",
