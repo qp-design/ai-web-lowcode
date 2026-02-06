@@ -98,7 +98,7 @@ export function useOrderInfo() {
           couponMoney = item.couponAmount;
         }
         couponList.push({
-          contractSettlBlance: PromotionInType[item.promotionInType],
+          contractSettlBlance: PromotionInType[item.promotionInType] || 'PM',
           contractSettlGmoney: couponMoney.toFixed(2),
           contractSettlPmoney: couponMoney.toFixed(2),
           contractSettlOpno: item.usercouponCode,
