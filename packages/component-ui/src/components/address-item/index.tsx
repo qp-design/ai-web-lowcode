@@ -60,9 +60,7 @@ const ItemSelect = ({onChange, form, description, callbackName, storeKey, openKe
             form.setFieldsValue({addressId});
 
             // 在确认订单页面需要查询运费
-            if(searchParams.get('shoppingGoodsIdStr') || searchParams.get('skuId') || searchParams.get('skuIdStr')) {
-                fetchFreight(addressId);
-            }
+            fetchFreight(addressId);
         }
     }, [addressList]);
 
@@ -95,9 +93,23 @@ const ItemSelect = ({onChange, form, description, callbackName, storeKey, openKe
     }
 
     const fetchFreight = async (id:string) => {
-        setLoading(true);
         const item = addressList.find((item:any) => item.addressId === id) || {};
         const { provinceCode, addressMember, addressPhone, provinceName , cityName, areaName, addressDetail } = item;
+
+        if(!(searchParams.get('shoppingGoodsIdStr') || searchParams.get('skuId') || searchParams.get('skuIdStr'))) {
+            setModuleStore({
+                _orderAddressInfo: {
+                    freight: 0,
+                    goodsReceiptMem: addressMember,
+                    goodsReceiptPhone: addressPhone,
+                    goodsReceiptArrdess: `${provinceName}-${cityName}-${areaName}-${addressDetail}`,
+                    areaCode: provinceCode
+                }
+            });
+            return
+        }
+        setLoading(true);
+
         try {
             let appendParam = {}
             if(searchParams.get('shoppingGoodsIdStr')) {
@@ -137,9 +149,7 @@ const ItemSelect = ({onChange, form, description, callbackName, storeKey, openKe
 
     const changeImpl = async (e: RadioChangeEvent, onChange: (e: any) => void) => {
         onChange(e.target.value);
-        if(searchParams.get('shoppingGoodsIdStr') || searchParams.get('skuId') || searchParams.get('skuIdStr')) {
-            await fetchFreight(e.target.value)
-        }
+        await fetchFreight(e.target.value)
     }
 
     const children = useMemo(() => {
