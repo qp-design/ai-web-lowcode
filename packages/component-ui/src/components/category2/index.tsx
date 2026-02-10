@@ -239,7 +239,6 @@ const ItemMemu = ({item}: any) => {
         params.append('goodsClassName', a.goodsClassName);
         if (classLevel === 3) {
             params.append('classtreeCode', a.goodsClassCode);
-
         } else {
             params.append('goodsClassParentcode', a.goodsClassCode);
         }
