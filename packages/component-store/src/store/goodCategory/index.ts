@@ -46,11 +46,11 @@ export const useGoodCategory = (
         breadList: breadList.concat({
           label: item[goodsClassName],
           params: {
-            classtreeCode: item.classtreeCode,
+            classtreeCode: item.goodsClassCode,
           },
           cateList: item.childList,
         }),
-        params: { classtreeCode: item.classtreeCode },
+        params: { classtreeCode: item.goodsClassCode },
         cateList: [item],
       });
     }
