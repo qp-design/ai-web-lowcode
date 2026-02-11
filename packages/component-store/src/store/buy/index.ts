@@ -7,7 +7,7 @@ import { useModuleContext } from "@brushes/component-core";
 export const useBuy = (goodsType?: string) => {
   const { navigator } = useNavigateImpl();
   const _skuInfo = useModuleContext((s) => s.moduleStore._skuInfo);
-  const goodNum = useModuleContext((s) => s.moduleStore.goodNum) || 1;
+  const goodNum = useModuleContext((s) => s.moduleStore.goodNum) || _skuInfo.goodsMinnum || 1;
 
   const add = async (e) => {
     e.stopPropagation();
