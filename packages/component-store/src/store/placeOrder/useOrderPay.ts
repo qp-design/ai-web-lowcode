@@ -1,6 +1,6 @@
 //@ts-nocheck
 import { get, omit, set } from "lodash";
-import { useState } from "react";
+import {useRef, useState} from "react";
 import { useModuleContext, initialValueOrder } from "@brushes/component-core";
 import { saveContract } from "qj-b2c-api";
 import { Form } from "antd";
@@ -11,6 +11,7 @@ import { post } from "@brushes/request";
 
 export function useOrderPay(selfPickupKey: string) {
   const navigator = useNavigate();
+  const goodsType = useRef(null);
   const [shoppingGoodsIdStr] = useSearchParamHook(["shoppingGoodsIdStr"]);
   const [noPay] = useSearchParamHook(["noPay"]);
   const { getGoodsList } = useGetCarNum();
@@ -58,6 +59,7 @@ export function useOrderPay(selfPickupKey: string) {
     } = orderAddressInfoMix(paramsInfo);
     return _orderDomainStr.map(
       (item: typeof initialValueOrder, index: number) => {
+        goodsType.current = item.shoppingType;
         return {
           // contractPaytime: new Date().valueOf(),
           // goodsPbillno: 0, // 成团人数 $storage.get('PeopleNum') || 0
@@ -135,7 +137,7 @@ export function useOrderPay(selfPickupKey: string) {
         _payMoney === 0 ||
         noPay
       ) {
-        navigator(`/result?contractBillcode=${contractBillcode}`);
+        navigator(`/result?contractBillcode=${contractBillcode}&goodsType=${goodsType.current}`);
       } else {
         const { dataObj } = await post(
           "web/oc/contract/syncContractBatchState.json",
