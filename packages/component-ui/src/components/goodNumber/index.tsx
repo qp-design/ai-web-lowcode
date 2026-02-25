@@ -17,13 +17,13 @@ export const GoodNumber = ({ text, saveStoreKey='goodNum', storeKey='_skuInfo', 
         }
         return 1
     }, [_skuInfo, stepKey]);
-    const goodNum = useModuleContext(s => s.moduleStore[saveStoreKey]) || _skuInfo[min] || 1;
+    const goodNum = useModuleContext(s => s.moduleStore[saveStoreKey]) || get(_skuInfo, min) || 1;
     useEffect(() => {
         if(onChange) {
-            onChange(_skuInfo[min]);
+            onChange(get(_skuInfo, min));
         }
         setModuleStore({
-            [saveStoreKey]: _skuInfo[min]
+            [saveStoreKey]: get(_skuInfo, min)
         })
     }, [_skuInfo[min]]);
 
@@ -46,8 +46,8 @@ export const GoodNumber = ({ text, saveStoreKey='goodNum', storeKey='_skuInfo', 
             <InputNumber
                 step={step}
                 style={{...restProps}}
-                min={_skuInfo[min] || 1}
-                max={_skuInfo[max]}
+                min={get(_skuInfo, min) || 1}
+                max={get(_skuInfo, max)}
                 value={goodNum}
                 onChange={setChange}
                 changeOnWheel

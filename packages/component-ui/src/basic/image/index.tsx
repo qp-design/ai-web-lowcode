@@ -3,6 +3,7 @@ import {fullpath, useNavigateImpl} from "@brushes/component-tool";
 import {useModuleContext} from "@brushes/component-core";
 import {HOCCodeWrapComponent} from '@brushes/core-transform'
 import {useMemo} from "react";
+import { get } from 'lodash';
 
 const ImageJsx = ({ image = {}, storeKey = '_skuInfo', borderRadius, width, code = '', ...restProps}: { storeKey?: string; width?: number; height?: number; borderRadius?: number; code?: string; image?: { imgUrl: string; path?: string }}) => {
     const _skuInfo = useModuleContext((s) => s.moduleStore[storeKey]);
@@ -10,7 +11,7 @@ const ImageJsx = ({ image = {}, storeKey = '_skuInfo', borderRadius, width, code
     const value = useMemo(() => {
         if (code && _skuInfo) {
             // @ts-ignore
-            return _skuInfo[code] || image.imgUrl;
+            return get(_skuInfo, code) || image.imgUrl;
         }
         return image.imgUrl;
     }, [image, code, _skuInfo]);
