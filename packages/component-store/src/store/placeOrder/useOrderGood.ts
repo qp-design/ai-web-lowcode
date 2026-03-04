@@ -100,8 +100,6 @@ export const useOrderGood = (storeKey: string) => {
               contractSettlBlance: "REB",
               contractSettlGmoney: Number(v.rebMoney.toFixed(2)),
               contractSettlPmoney: Number(v.rebMoney.toFixed(2)),
-              contractSettlOpno: vk.promotionCode,
-              contractSettlOpemo: vk.promotionName,
               contractSettlOpno2: channelInfo.channelCode,
               contractSettlOpno1: channelInfo.channelName,
             });
