@@ -237,7 +237,7 @@ const ItemMemu = ({item}: any) => {
         const params = new URLSearchParams();
         params.append('goodsClassName', a.goodsClassName);
         if (classLevel === 3) {
-            params.append('classtreeCode', a.goodsClassCode);
+            params.append('classtreeCode', a.classtreeCode);
 
         } else {
             params.append('goodsClassParentcode', a.goodsClassCode);

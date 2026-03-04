@@ -17,9 +17,9 @@ const useStyle = createStyles(({css, token}) => {
     }
 })
 
-export const GoodCategory = ({label, api, path = '', goodsClassName = 'goodsClassName', goodsClassCode = 'goodsClassCode', ...restProps}:any) => {
+export const GoodCategory = ({label, api, path = '', lastCode = 'classtreeCode', goodsClassName = 'goodsClassName', goodsClassCode = 'goodsClassCode', ...restProps}:any) => {
     const {styles} = useStyle();
-    const {cateList, implCate} = useGoodCategory(label, api, goodsClassName, goodsClassCode, path);
+    const {cateList, implCate} = useGoodCategory(label, api, goodsClassName, goodsClassCode, path, lastCode);
     return (
         <ul className={styles.container}>
             {

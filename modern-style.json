@@ -1,0 +1,1102 @@
+{
+  "ROOT": {
+    "type": {
+      "resolvedName": "ContainerWrap"
+    },
+    "isCanvas": true,
+    "props": {
+      "width": "100",
+      "height": 0,
+      "background": "#f8fafc",
+      "className": "root-container modern-theme",
+      "data-cy": "root-container"
+    },
+    "displayName": "ContainerWrap",
+    "custom": {},
+    "hidden": false,
+    "nodes": ["modernRootContainer"],
+    "linkedNodes": {}
+  },
+  "modernRootContainer": {
+    "type": {
+      "resolvedName": "OutContainer"
+    },
+    "isCanvas": true,
+    "props": {
+      "params": [],
+      "width": "1400",
+      "height": "auto",
+      "backgroundImage": "",
+      "background": "rgba(255,255,255,0)",
+      "flexDirection": "column"
+    },
+    "displayName": "外容器",
+    "custom": {},
+    "parent": "ROOT",
+    "hidden": false,
+    "nodes": ["modernHeader", "modernCategorySection", "modernSortSection", "modernDivider", "modernProductGrid"],
+    "linkedNodes": {}
+  },
+  "modernHeader": {
+    "type": {
+      "resolvedName": "Container"
+    },
+    "isCanvas": true,
+    "props": {
+      "width": "100%",
+      "margin": {},
+      "padding": {
+        "paddingLeft": 20,
+        "paddingRight": 20,
+        "paddingTop": 15,
+        "paddingBottom": 15
+      },
+      "positionValue": {},
+      "height": "auto",
+      "backgroundImage": "",
+      "background": "#ffffff",
+      "flexDirection": "row",
+      "justifyContent": "space-between",
+      "alignItems": "center",
+      "boxShadow": "0 2px 8px rgba(0,0,0,0.05)"
+    },
+    "displayName": "容器",
+    "custom": {},
+    "parent": "modernRootContainer",
+    "hidden": false,
+    "nodes": ["modernBreadcrumb", "modernUserNav"],
+    "linkedNodes": {}
+  },
+  "modernBreadcrumb": {
+    "type": {
+      "resolvedName": "BreadcrumbComponent"
+    },
+    "isCanvas": false,
+    "props": {
+      "color": "#64748b",
+      "fontSize": 14,
+      "fontWeight": 400,
+      "separator": ">"
+    },
+    "displayName": "面包屑",
+    "custom": {},
+    "parent": "modernHeader",
+    "hidden": false,
+    "nodes": [],
+    "linkedNodes": {}
+  },
+  "modernUserNav": {
+    "type": {
+      "resolvedName": "NavigatorComponent"
+    },
+    "isCanvas": false,
+    "props": {
+      "menu": [
+        {
+          "title": "购物车",
+          "path": "/car",
+          "imgUrl": "https://prodtyds.obs.cn-north-4.myhuaweicloud.com:443/img%2F20250331f7e7c9f325aa4b5cb8ee5c5ca828cdf8.png",
+          "badge": true
+        },
+        {
+          "title": "个人中心",
+          "path": "/user",
+          "icon": "user"
+        },
+        {
+          "title": "客服热线",
+          "imgUrl": "https://prodtyds.obs.cn-north-4.myhuaweicloud.com:443/img%2F202503314f43092f8bbd4c68858fa21ef1b2fe81.png"
+        }
+      ],
+      "isNeedLine": true,
+      "className": "modern-nav",
+      "padding": {
+        "paddingTop": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 15,
+        "paddingRight": 15
+      },
+      "color": "#475569"
+    },
+    "displayName": "NavigatorComponent",
+    "custom": {},
+    "parent": "modernHeader",
+    "hidden": false,
+    "nodes": [],
+    "linkedNodes": {}
+  },
+  "modernCategorySection": {
+    "type": {
+      "resolvedName": "Container"
+    },
+    "isCanvas": true,
+    "props": {
+      "width": "100%",
+      "margin": {
+        "marginTop": 20
+      },
+      "padding": {},
+      "positionValue": {},
+      "height": "auto",
+      "backgroundImage": "",
+      "background": "rgba(255,255,255,0)",
+      "flexDirection": "row"
+    },
+    "displayName": "容器",
+    "custom": {},
+    "parent": "modernRootContainer",
+    "hidden": false,
+    "nodes": ["categoryLabel", "modernCategoryContainer"],
+    "linkedNodes": {}
+  },
+  "categoryLabel": {
+    "type": {
+      "resolvedName": "Container"
+    },
+    "isCanvas": true,
+    "props": {
+      "width": "120",
+      "margin": {},
+      "padding": {
+        "paddingTop": 12,
+        "paddingBottom": 12
+      },
+      "positionValue": {},
+      "height": "auto",
+      "backgroundImage": "",
+      "background": "#0f172a",
+      "flexDirection": "column",
+      "justifyContent": "center",
+      "alignItems": "center",
+      "borderRadius": "8 0 0 8"
+    },
+    "displayName": "容器",
+    "custom": {},
+    "parent": "modernCategorySection",
+    "hidden": false,
+    "nodes": ["categoryText"],
+    "linkedNodes": {}
+  },
+  "categoryText": {
+    "type": {
+      "resolvedName": "Text"
+    },
+    "isCanvas": false,
+    "props": {
+      "fontWeight": 600,
+      "fontSize": 14,
+      "num": 1,
+      "color": "#ffffff",
+      "text": "商品分类",
+      "textAlign": "center",
+      "padding": {},
+      "margin": {}
+    },
+    "displayName": "文本",
+    "custom": {},
+    "parent": "categoryLabel",
+    "hidden": false,
+    "nodes": [],
+    "linkedNodes": {}
+  },
+  "modernCategoryContainer": {
+    "type": {
+      "resolvedName": "Container"
+    },
+    "isCanvas": true,
+    "props": {
+      "width": "1280",
+      "margin": {},
+      "padding": {
+        "paddingTop": 12,
+        "paddingBottom": 12,
+        "paddingLeft": 20,
+        "paddingRight": 20
+      },
+      "positionValue": {},
+      "height": "auto",
+      "backgroundImage": "",
+      "background": "#ffffff",
+      "flexDirection": "column",
+      "borderRadius": "0 8 8 0",
+      "boxShadow": "0 1px 3px rgba(0,0,0,0.08)"
+    },
+    "displayName": "容器",
+    "custom": {},
+    "parent": "modernCategorySection",
+    "hidden": false,
+    "nodes": ["modernGoodCategory"],
+    "linkedNodes": {}
+  },
+  "modernGoodCategory": {
+    "type": {
+      "resolvedName": "GoodCategoryComponent"
+    },
+    "isCanvas": false,
+    "props": {
+      "label": "全部商品",
+      "color": "#334155",
+      "fontSize": 14,
+      "fontWeight": 500,
+      "goodsClassName": "goodsClassName",
+      "goodsClassCode": "goodsClassCode",
+      "api": "/web/rs/rsGoodsClass/queryGoodsClassTreeForBusStr.json",
+      "activeColor": "#3b82f6",
+      "hoverColor": "#f1f5f9"
+    },
+    "displayName": "商品分类",
+    "custom": {},
+    "parent": "modernCategoryContainer",
+    "hidden": false,
+    "nodes": [],
+    "linkedNodes": {}
+  },
+  "modernSortSection": {
+    "type": {
+      "resolvedName": "Container"
+    },
+    "isCanvas": true,
+    "props": {
+      "width": "100%",
+      "margin": {
+        "marginTop": 15
+      },
+      "padding": {},
+      "positionValue": {},
+      "height": "auto",
+      "backgroundImage": "",
+      "background": "rgba(255,255,255,0)",
+      "flexDirection": "row"
+    },
+    "displayName": "容器",
+    "custom": {},
+    "parent": "modernRootContainer",
+    "hidden": false,
+    "nodes": ["sortLabel", "modernSortContainer"],
+    "linkedNodes": {}
+  },
+  "sortLabel": {
+    "type": {
+      "resolvedName": "Container"
+    },
+    "isCanvas": true,
+    "props": {
+      "width": "120",
+      "margin": {},
+      "padding": {
+        "paddingTop": 12,
+        "paddingBottom": 12
+      },
+      "positionValue": {},
+      "height": "auto",
+      "backgroundImage": "",
+      "background": "#0f172a",
+      "flexDirection": "column",
+      "justifyContent": "center",
+      "alignItems": "center",
+      "borderRadius": "8 0 0 8"
+    },
+    "displayName": "容器",
+    "custom": {},
+    "parent": "modernSortSection",
+    "hidden": false,
+    "nodes": ["sortText"],
+    "linkedNodes": {}
+  },
+  "sortText": {
+    "type": {
+      "resolvedName": "Text"
+    },
+    "isCanvas": false,
+    "props": {
+      "fontWeight": 600,
+      "fontSize": 14,
+      "num": 1,
+      "color": "#ffffff",
+      "text": "排序筛选",
+      "textAlign": "center",
+      "padding": {},
+      "margin": {}
+    },
+    "displayName": "文本",
+    "custom": {},
+    "parent": "sortLabel",
+    "hidden": false,
+    "nodes": [],
+    "linkedNodes": {}
+  },
+  "modernSortContainer": {
+    "type": {
+      "resolvedName": "Container"
+    },
+    "isCanvas": true,
+    "props": {
+      "width": "1280",
+      "margin": {},
+      "padding": {
+        "paddingTop": 12,
+        "paddingBottom": 12,
+        "paddingLeft": 20,
+        "paddingRight": 20
+      },
+      "positionValue": {},
+      "height": "auto",
+      "backgroundImage": "",
+      "background": "#ffffff",
+      "flexDirection": "column",
+      "borderRadius": "0 8 8 0",
+      "boxShadow": "0 1px 3px rgba(0,0,0,0.08)"
+    },
+    "displayName": "容器",
+    "custom": {},
+    "parent": "modernSortSection",
+    "hidden": false,
+    "nodes": ["modernSortComponent"],
+    "linkedNodes": {}
+  },
+  "modernSortComponent": {
+    "type": {
+      "resolvedName": "SortComponent"
+    },
+    "isCanvas": false,
+    "props": {
+      "color": "#334155",
+      "fontSize": 14,
+      "fontWeight": 500,
+      "config": [
+        {
+          "label": "默认排序",
+          "value": "",
+          "icon": "sort"
+        },
+        {
+          "label": "最新上架",
+          "value": "skuHdate",
+          "icon": "clock"
+        },
+        {
+          "label": "价格从低到高",
+          "value": "pricesetNprice_asc",
+          "icon": "arrow-up"
+        },
+        {
+          "label": "价格从高到低",
+          "value": "pricesetNprice_desc",
+          "icon": "arrow-down"
+        },
+        {
+          "label": "销量优先",
+          "value": "sales",
+          "icon": "fire"
+        }
+      ],
+      "activeColor": "#3b82f6",
+      "borderColor": "#e2e8f0",
+      "borderRadius": 6
+    },
+    "displayName": "商品排序",
+    "custom": {},
+    "parent": "modernSortContainer",
+    "hidden": false,
+    "nodes": [],
+    "linkedNodes": {}
+  },
+  "modernDivider": {
+    "type": {
+      "resolvedName": "DividerComponent"
+    },
+    "isCanvas": false,
+    "props": {
+      "dashed": false,
+      "plain": false,
+      "borderWidth": 1,
+      "orientationMargin": 0,
+      "orientation": "center",
+      "type": "horizontal",
+      "margin": {
+        "marginBottom": 0,
+        "marginLeft": 0,
+        "marginRight": 0,
+        "marginTop": 20
+      },
+      "borderColor": "#e2e8f0"
+    },
+    "displayName": "线条",
+    "custom": {},
+    "parent": "modernRootContainer",
+    "hidden": false,
+    "nodes": [],
+    "linkedNodes": {}
+  },
+  "modernProductGrid": {
+    "type": {
+      "resolvedName": "Container"
+    },
+    "isCanvas": true,
+    "props": {
+      "width": "100%",
+      "margin": {},
+      "padding": {},
+      "positionValue": {},
+      "height": "auto",
+      "backgroundImage": "",
+      "background": "rgba(255,255,255,0)",
+      "flexDirection": "column"
+    },
+    "displayName": "容器",
+    "custom": {},
+    "parent": "modernRootContainer",
+    "hidden": false,
+    "nodes": ["modernApiComponent"],
+    "linkedNodes": {}
+  },
+  "modernApiComponent": {
+    "type": {
+      "resolvedName": "ApiComponent"
+    },
+    "isCanvas": false,
+    "props": {
+      "componentType": "list",
+      "gap": 20,
+      "num": 4,
+      "cacheParams": false,
+      "isSearch": true,
+      "pageSize": 12,
+      "defaultValue": "{}",
+      "dataPath": "list",
+      "description": "暂无商品数据",
+      "margin": {
+        "marginTop": 20,
+        "marginBottom": 20,
+        "marginLeft": 0,
+        "marginRight": 0
+      },
+      "pagination": true,
+      "api": "web/es/searchengine/find.json",
+      "rows": 24,
+      "params": [
+        {
+          "key": "goodsClassParentcode",
+          "value": ""
+        },
+        {
+          "key": "classtreeCode"
+        },
+        {
+          "key": "searchParam"
+        },
+        {
+          "key": "goodsType",
+          "value": "00,40,07,12"
+        },
+        {
+          "key": "bizType",
+          "value": "sku"
+        },
+        {
+          "key": "goodsOrigin",
+          "value": "0,8,6,11"
+        }
+      ],
+      "searchPlaceholder": "搜索商品名称、SKU编码...",
+      "searchButtonText": "搜索",
+      "searchButtonType": "primary"
+    },
+    "displayName": "API组件",
+    "custom": {},
+    "parent": "modernProductGrid",
+    "hidden": false,
+    "nodes": [],
+    "linkedNodes": {
+      "card-basic": "modernCardContainer"
+    }
+  },
+  "modernCardContainer": {
+    "type": {
+      "resolvedName": "Container"
+    },
+    "isCanvas": true,
+    "props": {
+      "width": "100%",
+      "margin": {},
+      "padding": {},
+      "positionValue": {},
+      "height": "auto",
+      "backgroundImage": "",
+      "background": "rgba(255,255,255,0)",
+      "flexDirection": "column"
+    },
+    "displayName": "容器",
+    "custom": {},
+    "parent": "modernApiComponent",
+    "hidden": false,
+    "nodes": ["modernCardComponent"],
+    "linkedNodes": {}
+  },
+  "modernCardComponent": {
+    "type": {
+      "resolvedName": "CardComponent"
+    },
+    "isCanvas": false,
+    "props": {
+      "borderRadius": 12,
+      "borderColor": "#e2e8f0",
+      "padding": {
+        "paddingLeft": 16,
+        "paddingRight": 16,
+        "paddingTop": 16,
+        "paddingBottom": 16
+      },
+      "boxShadow": "0 4px 12px rgba(0,0,0,0.05)",
+      "hoverEffect": "scale",
+      "scaleFactor": 1.02,
+      "$_actions": "\n/* 导入对应的模块*/\nimport { useModuleContext } from \"@brushes/component-core\";\n                \n/* 导入对应的模块*/\nimport { useNavigateImpl } from \"@brushes/component-tool\";\n\nfunction useDiyHook() {\n      const skuInfo = useModuleContext(s=> s.moduleStore._skuInfo)\n    /* 自定义hook里面导入 */\n    const { navigator } = useNavigateImpl();\n    /* @param 路由地址  '/path?a=b&c=d' */\n    return () => {\n        navigator(`/goodDetail?skuCode=${skuInfo.skuCode}&skuNo=${skuInfo.skuNo}`);\n    }\n}\nexport default useDiyHook;\n                ",
+      "$$_actions": "\"use strict\";Object.defineProperty(exports, \"__esModule\", {value: true});\n\n/* 导入对应的模块*/\nvar _componentcore = require('@brushes/component-core');\n                \n/* 导入对应的模块*/\nvar _componenttool = require('@brushes/component-tool');\n\nfunction useDiyHook() {\n      const skuInfo = _componentcore.useModuleContext.call(void 0, s=> s.moduleStore._skuInfo)\n    /* 自定义hook里面导入 */\n    const { navigator } = _componenttool.useNavigateImpl.call(void 0, );\n    /* @param 路由地址  '/path?a=b&c=d' */\n    return () => {\n        navigator(`/goodDetail?skuCode=${skuInfo.skuCode}&skuNo=${skuInfo.skuNo}`);\n    }\n}\nexports. default = useDiyHook;\n                "
+    },
+    "displayName": "上下卡片",
+    "custom": {},
+    "parent": "modernCardContainer",
+    "hidden": false,
+    "nodes": [],
+    "linkedNodes": {
+      "card-top": "modernCardInner"
+    }
+  },
+  "modernCardInner": {
+    "type": {
+      "resolvedName": "Container"
+    },
+    "isCanvas": true,
+    "props": {
+      "width": "100%",
+      "margin": {},
+      "padding": {},
+      "positionValue": {},
+      "height": "auto",
+      "backgroundImage": "",
+      "background": "rgba(255,255,255,0)",
+      "flexDirection": "column"
+    },
+    "displayName": "容器",
+    "custom": {},
+    "parent": "modernCardComponent",
+    "hidden": false,
+    "nodes": ["modernCardImage", "modernCardContent"],
+    "linkedNodes": {}
+  },
+  "modernCardImage": {
+    "type": {
+      "resolvedName": "ImageComponent"
+    },
+    "isCanvas": false,
+    "props": {
+      "width": "100%",
+      "height": 200,
+      "storeKey": "_skuInfo",
+      "image": {
+        "imgUrl": ""
+      },
+      "code": "dataPic",
+      "borderRadius": 8,
+      "objectFit": "cover",
+      "hoverEffect": "brightness",
+      "brightnessValue": 1.1
+    },
+    "displayName": "图片",
+    "custom": {},
+    "parent": "modernCardInner",
+    "hidden": false,
+    "nodes": [],
+    "linkedNodes": {}
+  },
+  "modernCardContent": {
+    "type": {
+      "resolvedName": "Container"
+    },
+    "isCanvas": true,
+    "props": {
+      "width": "100%",
+      "margin": {},
+      "padding": {
+        "paddingTop": 12,
+        "paddingBottom": 12,
+        "paddingLeft": 0,
+        "paddingRight": 0
+      },
+      "positionValue": {},
+      "height": "auto",
+      "backgroundImage": "",
+      "background": "rgba(255,255,255,0)",
+      "flexDirection": "column"
+    },
+    "displayName": "容器",
+    "custom": {},
+    "parent": "modernCardInner",
+    "hidden": false,
+    "nodes": ["modernProductTitle", "modernSkuInfo", "modernSpecInfo", "modernPriceSection", "modernActionSection"],
+    "linkedNodes": {}
+  },
+  "modernProductTitle": {
+    "type": {
+      "resolvedName": "Text"
+    },
+    "isCanvas": false,
+    "props": {
+      "module": "moduleStore",
+      "storeKey": "_skuInfo",
+      "fontWeight": 600,
+      "fontSize": 15,
+      "num": 2,
+      "color": "#1e293b",
+      "text": "默认文本",
+      "textAlign": "left",
+      "padding": {},
+      "margin": {
+        "marginTop": 0,
+        "marginBottom": 8
+      },
+      "code": "goodsName",
+      "width": "100%",
+      "lineHeight": 1.4
+    },
+    "displayName": "文本",
+    "custom": {},
+    "parent": "modernCardContent",
+    "hidden": false,
+    "nodes": [],
+    "linkedNodes": {}
+  },
+  "modernSkuInfo": {
+    "type": {
+      "resolvedName": "Container"
+    },
+    "isCanvas": false,
+    "props": {
+      "width": "100%",
+      "margin": {},
+      "padding": {},
+      "positionValue": {},
+      "height": "auto",
+      "backgroundImage": "",
+      "background": "rgba(255,255,255,0)",
+      "flexDirection": "row",
+      "justifyContent": "space-between",
+      "alignItems": "center"
+    },
+    "displayName": "容器",
+    "custom": {},
+    "parent": "modernCardContent",
+    "hidden": false,
+    "nodes": ["modernSkuLabel", "modernSkuValue"],
+    "linkedNodes": {}
+  },
+  "modernSkuLabel": {
+    "type": {
+      "resolvedName": "Text"
+    },
+    "isCanvas": false,
+    "props": {
+      "module": "moduleStore",
+      "storeKey": "_skuInfo",
+      "fontWeight": 400,
+      "fontSize": 12,
+      "num": 2,
+      "color": "#64748b",
+      "text": "SKU编码：",
+      "textAlign": "left",
+      "padding": {},
+      "margin": {}
+    },
+    "displayName": "文本",
+    "custom": {},
+    "parent": "modernSkuInfo",
+    "hidden": false,
+    "nodes": [],
+    "linkedNodes": {}
+  },
+  "modernSkuValue": {
+    "type": {
+      "resolvedName": "Text"
+    },
+    "isCanvas": false,
+    "props": {
+      "module": "moduleStore",
+      "storeKey": "_skuInfo",
+      "fontWeight": 500,
+      "fontSize": 12,
+      "num": 1,
+      "color": "#475569",
+      "text": "默认文本",
+      "textAlign": "right",
+      "padding": {},
+      "margin": {},
+      "code": "goodsShowno",
+      "width": "auto"
+    },
+    "displayName": "文本",
+    "custom": {},
+    "parent": "modernSkuInfo",
+    "hidden": false,
+    "nodes": [],
+    "linkedNodes": {}
+  },
+  "modernSpecInfo": {
+    "type": {
+      "resolvedName": "Container"
+    },
+    "isCanvas": false,
+    "props": {
+      "width": "100%",
+      "margin": {},
+      "padding": {
+        "paddingBottom": 8
+      },
+      "positionValue": {},
+      "height": "auto",
+      "backgroundImage": "",
+      "background": "rgba(255,255,255,0)",
+      "flexDirection": "row",
+      "justifyContent": "space-between",
+      "alignItems": "center"
+    },
+    "displayName": "容器",
+    "custom": {},
+    "parent": "modernCardContent",
+    "hidden": false,
+    "nodes": ["modernSpecLabel", "modernSpecValue"],
+    "linkedNodes": {}
+  },
+  "modernSpecLabel": {
+    "type": {
+      "resolvedName": "Text"
+    },
+    "isCanvas": false,
+    "props": {
+      "module": "moduleStore",
+      "storeKey": "_skuInfo",
+      "fontWeight": 400,
+      "fontSize": 12,
+      "num": 2,
+      "color": "#64748b",
+      "text": "商品规格：",
+      "textAlign": "left",
+      "padding": {},
+      "margin": {}
+    },
+    "displayName": "文本",
+    "custom": {},
+    "parent": "modernSpecInfo",
+    "hidden": false,
+    "nodes": [],
+    "linkedNodes": {}
+  },
+  "modernSpecValue": {
+    "type": {
+      "resolvedName": "Text"
+    },
+    "isCanvas": false,
+    "props": {
+      "module": "moduleStore",
+      "storeKey": "_skuInfo",
+      "fontWeight": 500,
+      "fontSize": 12,
+      "num": 1,
+      "color": "#475569",
+      "text": "默认文本",
+      "textAlign": "right",
+      "padding": {},
+      "margin": {},
+      "width": "auto",
+      "code": "skuName"
+    },
+    "displayName": "文本",
+    "custom": {},
+    "parent": "modernSpecInfo",
+    "hidden": false,
+    "nodes": [],
+    "linkedNodes": {}
+  },
+  "modernPriceSection": {
+    "type": {
+      "resolvedName": "Container"
+    },
+    "isCanvas": false,
+    "props": {
+      "width": "100%",
+      "margin": {},
+      "padding": {},
+      "positionValue": {},
+      "height": "auto",
+      "backgroundImage": "",
+      "background": "rgba(255,255,255,0)",
+      "flexDirection": "row",
+      "color": "#dc2626",
+      "alignItems": "center",
+      "justifyContent": "space-between"
+    },
+    "displayName": "容器",
+    "custom": {},
+    "parent": "modernCardContent",
+    "hidden": false,
+    "nodes": ["modernPriceLeft", "modernPriceRight"],
+    "linkedNodes": {}
+  },
+  "modernPriceLeft": {
+    "type": {
+      "resolvedName": "Container"
+    },
+    "isCanvas": false,
+    "props": {
+      "width": "auto",
+      "margin": {},
+      "padding": {},
+      "positionValue": {},
+      "height": "auto",
+      "backgroundImage": "",
+      "background": "rgba(255,255,255,0)",
+      "flexDirection": "row",
+      "alignItems": "baseline"
+    },
+    "displayName": "容器",
+    "custom": {},
+    "parent": "modernPriceSection",
+    "hidden": false,
+    "nodes": ["modernCurrency", "modernPrice", "modernUnitSeparator", "modernUnit"],
+    "linkedNodes": {}
+  },
+  "modernCurrency": {
+    "type": {
+      "resolvedName": "Text"
+    },
+    "isCanvas": false,
+    "props": {
+      "module": "moduleStore",
+      "storeKey": "_skuInfo",
+      "fontWeight": 500,
+      "fontSize": 14,
+      "num": 2,
+      "color": "#dc2626",
+      "text": "¥",
+      "textAlign": "left",
+      "padding": {},
+      "margin": {}
+    },
+    "displayName": "文本",
+    "custom": {},
+    "parent": "modernPriceLeft",
+    "hidden": false,
+    "nodes": [],
+    "linkedNodes": {}
+  },
+  "modernPrice": {
+    "type": {
+      "resolvedName": "Text"
+    },
+    "isCanvas": false,
+    "props": {
+      "module": "moduleStore",
+      "storeKey": "_skuInfo",
+      "fontWeight": 600,
+      "fontSize": 20,
+      "num": 2,
+      "color": "#dc2626",
+      "text": "默认文本",
+      "textAlign": "left",
+      "padding": {},
+      "margin": {},
+      "code": "pricesetNprice"
+    },
+    "displayName": "文本",
+    "custom": {},
+    "parent": "modernPriceLeft",
+    "hidden": false,
+    "nodes": [],
+    "linkedNodes": {}
+  },
+  "modernUnitSeparator": {
+    "type": {
+      "resolvedName": "Text"
+    },
+    "isCanvas": false,
+    "props": {
+      "module": "moduleStore",
+      "storeKey": "_skuInfo",
+      "fontWeight": 400,
+      "fontSize": 12,
+      "num": 2,
+      "color": "#94a3b8",
+      "text": "/",
+      "textAlign": "left",
+      "padding": {},
+      "margin": {
+        "marginLeft": 4,
+        "marginRight": 4
+      }
+    },
+    "displayName": "文本",
+    "custom": {},
+    "parent": "modernPriceLeft",
+    "hidden": false,
+    "nodes": [],
+    "linkedNodes": {}
+  },
+  "modernUnit": {
+    "type": {
+      "resolvedName": "Text"
+    },
+    "isCanvas": false,
+    "props": {
+      "module": "moduleStore",
+      "storeKey": "_skuInfo",
+      "fontWeight": 400,
+      "fontSize": 12,
+      "num": 2,
+      "color": "#94a3b8",
+      "text": "默认文本",
+      "textAlign": "left",
+      "padding": {},
+      "margin": {},
+      "code": "partsnameWeightunit"
+    },
+    "displayName": "文本",
+    "custom": {},
+    "parent": "modernPriceLeft",
+    "hidden": false,
+    "nodes": [],
+    "linkedNodes": {}
+  },
+  "modernPriceRight": {
+    "type": {
+      "resolvedName": "Container"
+    },
+    "isCanvas": false,
+    "props": {
+      "width": "auto",
+      "margin": {},
+      "padding": {},
+      "positionValue": {},
+      "height": "auto",
+      "backgroundImage": "",
+      "background": "rgba(255,255,255,0)",
+      "flexDirection": "row",
+      "alignItems": "center"
+    },
+    "displayName": "容器",
+    "custom": {},
+    "parent": "modernPriceSection",
+    "hidden": false,
+    "nodes": ["modernStockInfo"],
+    "linkedNodes": {}
+  },
+  "modernStockInfo": {
+    "type": {
+      "resolvedName": "Text"
+    },
+    "isCanvas": false,
+    "props": {
+      "module": "moduleStore",
+      "storeKey": "_skuInfo",
+      "fontWeight": 400,
+      "fontSize": 11,
+      "num": 1,
+      "color": "#22c55e",
+      "text": "有货",
+      "textAlign": "right",
+      "padding": {
+        "paddingTop": 2,
+        "paddingBottom": 2,
+        "paddingLeft": 6,
+        "paddingRight": 6
+      },
+      "margin": {},
+      "background": "#dcfce7",
+      "borderRadius": 4
+    },
+    "displayName": "文本",
+    "custom": {},
+    "parent": "modernPriceRight",
+    "hidden": false,
+    "nodes": [],
+    "linkedNodes": {}
+  },
+  "modernActionSection": {
+    "type": {
+      "resolvedName": "Container"
+    },
+    "isCanvas": true,
+    "props": {
+      "width": "100%",
+      "margin": {
+        "marginTop": 12
+      },
+      "padding": {},
+      "positionValue": {},
+      "height": "auto",
+      "backgroundImage": "",
+      "background": "rgba(255,255,255,0)",
+      "flexDirection": "row",
+      "justifyContent": "space-between",
+      "alignItems": "center"
+    },
+    "displayName": "容器",
+    "custom": {},
+    "parent": "modernCardContent",
+    "hidden": false,
+    "nodes": ["modernQuantitySelector", "modernAddCartButton"],
+    "linkedNodes": {}
+  },
+  "modernQuantitySelector": {
+    "type": {
+      "resolvedName": "GoodNumberComponent"
+    },
+    "isCanvas": false,
+    "props": {
+      "width": 100,
+      "storeKey": "_skuInfo",
+      "stepKey": "goodsTopnum",
+      "min": "goodsMinnum",
+      "max": "goodsSupplynum",
+      "saveStoreKey": "goodNum",
+      "borderColor": "#e2e8f0",
+      "borderRadius": 6,
+      "buttonColor": "#3b82f6",
+      "buttonHoverColor": "#2563eb"
+    },
+    "displayName": "商品数量",
+    "custom": {},
+    "parent": "modernActionSection",
+    "hidden": false,
+    "nodes": [],
+    "linkedNodes": {}
+  },
+  "modernAddCartButton": {
+    "type": {
+      "resolvedName": "AddCartComponent"
+    },
+    "isCanvas": false,
+    "props": {
+      "type": "primary",
+      "text": "加入购物车",
+      "car": {},
+      "fontSize": 13,
+      "padding": {
+        "paddingTop": 8,
+        "paddingRight": 16,
+        "paddingBottom": 8,
+        "paddingLeft": 16
+      },
+      "borderRadius": 6,
+      "background": "#3b82f6",
+      "color": "#ffffff",
+      "hoverBackground": "#2563eb",
+      "icon": "shopping-cart",
+      "iconPosition": "left"
+    },
+    "displayName": "加入购物车",
+    "custom": {},
+    "parent": "modernActionSection",
+    "hidden": false,
+    "nodes": [],
+    "linkedNodes": {}
+  }
+}

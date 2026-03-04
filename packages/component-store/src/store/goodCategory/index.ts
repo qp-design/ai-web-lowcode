@@ -10,6 +10,7 @@ export const useGoodCategory = (
   goodsClassName: string,
   goodsClassCode: string,
   path,
+  lastCode
 ) => {
   const setModuleStore = useModuleContext((s) => s.setModuleStore);
   const cateList = useModuleContext((s) => s.moduleStore.cateList) || [];
@@ -46,11 +47,11 @@ export const useGoodCategory = (
         breadList: breadList.concat({
           label: item[goodsClassName],
           params: {
-            classtreeCode: item.goodsClassCode,
+            classtreeCode: item[lastCode],
           },
           cateList: item.childList,
         }),
-        params: { classtreeCode: item.goodsClassCode },
+        params: { classtreeCode: item[lastCode] },
         cateList: [item],
       });
     }

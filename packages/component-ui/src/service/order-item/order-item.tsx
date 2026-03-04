@@ -1,4 +1,4 @@
-import {Fragment, useState} from "react";
+import {Fragment, useEffect, useState} from "react";
 import {fixPrice} from "@brushes/component-tool";
 import {Text} from '../../basic';
 import {useComponentListData, useGetCarNum} from "@brushes/component-store-web";
@@ -20,6 +20,7 @@ const InputJsx = () => {
      */
     const { goodsTopnum, goodsCamount, shoppingGoodsId, goodsSupplynum, goodsMinnum = 1 } = useModuleContext(s => s.moduleStore._skuInfo) || { goodsCamount: 1};
     const retry = useModuleContext(s=> s.moduleStore.retry);
+
     const updateNum = debounce(async (e: number) => {
         let n = e;
         if(n < goodsMinnum) {
@@ -105,7 +106,18 @@ const MergePrice = ({price = 'pricesetNprice', amount = 'goodsCamount'}: {price:
 export const MultiplyPrice = HOCCodeWrapComponent(MergePrice)
 // export const DeleteHandlerComponent = HOCCodeWrapComponent(DeleteHandler);
 
-export const ShoppGoodItem = ({item}: { item: any; }) => {
+export const ShoppGoodItem = ({item, retry}: { item: any; retry: any }) => {
+    const setModuleStore = useModuleContext((s) => s.setModuleStore);
+
+    useEffect(() => {
+        let obj: { [v: string]: any } = {};
+        if (retry) {
+            obj.retry = retry;
+        }
+        obj._skuInfo = item;
+        setModuleStore(obj);
+    }, [retry, item]);
+
     return (
         <Element
             alignItems={'center'}
@@ -222,8 +234,8 @@ const ShoppGood = ({shoppingGoodsList, callbackName}: any) => {
                 shoppingGoodsList.map((item) => {
                     return (
                         <Fragment key={item.shoppingGoodsId}>
-                            <ModuleProvider moduleStore={{_skuInfo: item, retry}}>
-                                <ShoppGoodItem item={item}/>
+                             <ModuleProvider>
+                                <ShoppGoodItem item={item} retry={retry}/>
                             </ModuleProvider>
                         </Fragment>
                     )

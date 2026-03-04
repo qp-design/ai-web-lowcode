@@ -68,6 +68,11 @@ const baseFormField: formConfigType[] = [
         name: 'goodsClassCode',
         type: 'text',
       },
+      {
+        label: '分类最后一级key',
+        name: 'lastCode',
+        type: 'text',
+      },
     ]
   }
 ]

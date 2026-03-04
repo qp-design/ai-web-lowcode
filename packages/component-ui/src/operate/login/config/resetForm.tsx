@@ -77,7 +77,7 @@ export const forgetAndRegister: Array<FieldType> = [
     },
     {
         name: 'userPwsswd',
-        type: 'text',
+        type: 'password',
         label: '',
         rules: [
             {

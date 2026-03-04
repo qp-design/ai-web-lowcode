@@ -257,6 +257,7 @@ const service : Array<TypeComponent> = [
         goodsClassName: 'goodsClassName',
         goodsClassCode: 'goodsClassCode',
         api: '/web/rs/rsGoodsClass/queryGoodsClassTreeForBusStr.json',
+        lastCode: 'classtreeCode',
       },
       related: {
         settings: GoodCategoryComponentSettings,
